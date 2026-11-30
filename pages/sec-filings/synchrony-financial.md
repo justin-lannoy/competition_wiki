@@ -5,13 +5,13 @@ competitor: [[synchrony-financial]]
 parent: Synchrony Financial
 ticker: SYF
 count: 63
-created: 2026-11-23
-updated: 2026-11-23
+created: 2026-11-30
+updated: 2026-11-30
 ---
 
 # Synchrony Financial — SEC Filings
 
-_Updated: November 23, 2026_  ·  Filer for [[synchrony-financial]] (SYF)
+_Updated: November 30, 2026_  ·  Filer for [[synchrony-financial]] (SYF)
 
 ## Financial trends
 

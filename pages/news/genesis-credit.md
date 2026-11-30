@@ -2,14 +2,14 @@
 title: Genesis Credit — Recent Coverage
 type: news
 competitor: [[genesis-credit]]
-count: 30
-created: 2026-11-23
-updated: 2026-11-23
+count: 31
+created: 2026-11-30
+updated: 2026-11-30
 ---
 
 # Genesis Credit — Recent Coverage
 
-_Updated: November 23, 2026_  ·  News & PR for [[genesis-credit]]
+_Updated: November 30, 2026_  ·  News & PR for [[genesis-credit]]
 
 ## Coverage
 
@@ -17,9 +17,10 @@ _Updated: November 23, 2026_  ·  News & PR for [[genesis-credit]]
 | --- | --- | --- | --- |
 | 2026-11-23 | — | Payments Dive | [Travel brands aren’t the only ones that benefit from non-prime credit card partnerships](https://news.google.com/rss/articles/CBMitwFBVV95cUxPR28wX3VqXzlNVnhuYWJyZXdDbElvR3BOVnlhMUhKUjNKMW5WY1dNZnBRdVUxR2gxODBnYV9SdVlqQ3doaEV4aGQ1Q1h0Qkk2Zm8waEpuY1NITnI4SnQyNjBiUzRNaGlzdHZaYzN5VDNNSk1TNmNrQzlIZnJ0SFVtZElOZXpILWszbGJFMWEzVjNqZnRsUnF3LVctLVEyUXBvdUlxVEFjS2I5Y3k2V3JNRUZqX2o2U3c?oc=5) |
 | 2026-11-23 | — | Claim Depot | [Genesis Credit Management class action alleges data breach exposed customer data](https://news.google.com/rss/articles/CBMiugFBVV95cUxQdzJzbm9LOW8wZXN0YlNZTWFXRmU1U3BtamJOVEUyaWU3ZHJ0Mi1nWlBuSXVacE9jNFlNcEpQckZTQ1RPd0RmWFRTYmZWU3NUZTRNMmgzNVB4ZTU5RXFwcnRQQWp1VkxZc2lVNG9iU1V2eXh3aWF0RXJMMzJXeHk3REZqTy1YcnZ0d1I5ZkpuU1lsRkEwbEpfc1g3SmZFU1dmbm1yTUlWQVM2MU9pYmlEVzZrSFhJUWlYQVE?oc=5) |
-| 2026-11-19 | — | The Wise Marketer | [Concora Credit on What Non-Prime Co-Brand Cardholders Want](https://news.google.com/rss/articles/CBMiiAFBVV95cUxON3g4eGlHM183UHFlenlTWWhWWlI5UTJ6ZDdnekstaklQOGhFa0JuOHZsZUVlME9tN212UHRNQjJYMF8zOS1ydTAwZFE5eDh6bVVCdllwaHMwbW95ajBrYVFXLW56MmxzWlMxd1Vlb1RqR2FZcThwNGpLYWhmVTl2NHZhS1luWmhT?oc=5) |
+| 2026-11-19 | — | The Wise Marketer | [What Non-Prime Cardholders Want From a Co-Brand Card](https://news.google.com/rss/articles/CBMiiAFBVV95cUxON3g4eGlHM183UHFlenlTWWhWWlI5UTJ6ZDdnekstaklQOGhFa0JuOHZsZUVlME9tN212UHRNQjJYMF8zOS1ydTAwZFE5eDh6bVVCdllwaHMwbW95ajBrYVFXLW56MmxzWlMxd1Vlb1RqR2FZcThwNGpLYWhmVTl2NHZhS1luWmhT?oc=5) |
 | 2026-11-17 | — | NerdWallet | [5 Things to Know About the Concora Credit Mastercard](https://news.google.com/rss/articles/CBMic0FVX3lxTE9fSzAyY3YtWDd0cEhlNGVQVUEyRHVfeGcxRFA1XzRJTm56ZWlVX2NyRGRDOGNfdWIyUEZYSXdWVEVfNzd3WUVJT3BvV1d3T3lmcjJxMXdXLXpjeXZURnRWWVB5NGQtWkhPdVZwM3g5X2JYN1U?oc=5) |
 | 2026-11-13 | — | Traders Union | [Notting Hill Genesis credit rating cut to BBB+ as leverage pressures persist](https://news.google.com/rss/articles/CBMinwFBVV95cUxNRDV5TkxKQmpDMzN4RjZMMFVkbDNhTUFsbVVxSkgwQWJRT3MtWEVQbHZfMEY2QWlzVkI1Z0pFM0NZeE1BQ1ZBaTZtVVZ6U09fZlhJaVRpWkQ2WUgzQ2dYcXBwMzJINTZsZXhuTXBpYmExTDJjNzJsbTkzRmRzaWNuT093TzVNaFIxRm5LWG1qUENvOXB2TUhoNVNKOE5yczg?oc=5) |
+| 2026-10-25 | — | yespress.io | [Atlanticus - The Second Look Economy](https://news.google.com/rss/articles/CBMiREFVX3lxTE1zSGE2Y3FiSmhnNkN6N0syb3dlWHFXWHhPREdGT0IzdTg3ZnE5YUFKSmYxa29iM1NURzc0NUdsQnRmVUN0?oc=5) |
 | 2026-10-23 | low | NerdWallet | [What Is Concora Credit, and Are Its Credit Cards Right for You?](https://news.google.com/rss/articles/CBMipgFBVV95cUxQRk51SDB1S3YyeXVrUUxPN3FWWURVbHY2MjdNOWxxa09ZTGV0RkhBc19wQUg1LXdVa2VTeUlSU2ZVc2ZFdDJXQVFqNmR4MDVPZU4zaEt5VW1mSnZyMXpyTnJvaDhDUjJuaTRaWTFyVnVOeXI3RW9kV1ZTWDZ5VFpNOGJybGlFUVdISkdvOXVWOFRpLVZ2UkhGRy1YbVZBTENYQjIzaE1B?oc=5) |
 | 2026-10-23 | low | NerdWallet | [5 Things to Know About the Indigo Credit Card](https://news.google.com/rss/articles/CBMifEFVX3lxTE5KcE1nemxRV2dzUkcwRXR2Nlk1cko2aE5ROTFta1RWcTR6am5na3g5S0Z6RnJrd3Z3ay1qNzhEeVRHNlp5MTREYnZxeGwyS3BmWnNqZVVvT3A3Z0M2blc4QzE5bG94NVhDN2lvZWtOWkMzUVV6eFBxWXJpNTc?oc=5) |
 | 2026-10-23 | — | Hindustan Times | [Credit Card and Personal Loan Usage in India: What Recent Trends Show \| Hindustan Times](https://news.google.com/rss/articles/CBMixwFBVV95cUxPOEVWNW1fUjdWOG9PeGRxOWRfYnNTUk5BaEpjT2s5X1FTOWdUMV9YbUY5eTcwN0lob01qRVpkSjNyTnByTHdCY1JLSzNLOWpUSThzZ2hUd0Z1WVNEU1k3MzEybjgxN2xJZUJnOEY1TFJsb1l1Y3lMQUtRUVhCSG1yN0ZzWXVsSDB3SWF1TWNpcWwwSHY2QWw4el9TalJKNUFkdWdkYVFTT1lvX2tMM284S1FuTk9aMk5sSGhjQ0Qza3IxODJOS0U40gHMAUFVX3lxTFA0X3RVNWVlaGpLQ2ZQdWFhT1ROV3NTYWpKQ1hjMkswSlU4eTY5MjBMZm1Ba20tWUJBRGlZTmNSX1hfTUpwaXotbENZLUxwaTlNdF92ak5VVVYxUG5yUGpqbzBRNk1HWndVS2tVYmVWRUxITWlVMTZHZFRMVkFNQWRSRnI4Ui1ORVNLVW1ZeXlveHFTNGxuSlJ3LXZWVlFQMVNxUGtpZjlDbVoySkMyWWx1OUlZTDB1dS1HM0tEck8wMWVZMmxVZzNZRjFCZA?oc=5) |

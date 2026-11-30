@@ -3,13 +3,13 @@ title: HFD (Healthcare Finance Direct) — Recent Coverage
 type: news
 competitor: [[healthcare-finance-direct]]
 count: 16
-created: 2026-11-23
-updated: 2026-11-23
+created: 2026-11-30
+updated: 2026-11-30
 ---
 
 # HFD (Healthcare Finance Direct) — Recent Coverage
 
-_Updated: November 23, 2026_  ·  News & PR for [[healthcare-finance-direct]]
+_Updated: November 30, 2026_  ·  News & PR for [[healthcare-finance-direct]]
 
 ## Coverage
 

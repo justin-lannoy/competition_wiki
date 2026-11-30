@@ -5,13 +5,13 @@ competitor: [[klarna]]
 parent: Klarna Group
 ticker: KLAR
 count: 15
-created: 2026-11-23
-updated: 2026-11-23
+created: 2026-11-30
+updated: 2026-11-30
 ---
 
 # Klarna Group — SEC Filings
 
-_Updated: November 23, 2026_  ·  Filer for [[klarna]] (KLAR)
+_Updated: November 30, 2026_  ·  Filer for [[klarna]] (KLAR)
 
 ## Filings
 

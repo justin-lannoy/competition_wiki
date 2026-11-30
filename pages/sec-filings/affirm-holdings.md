@@ -5,13 +5,13 @@ competitor: [[affirm]]
 parent: Affirm Holdings
 ticker: AFRM
 count: 35
-created: 2026-11-23
-updated: 2026-11-23
+created: 2026-11-30
+updated: 2026-11-30
 ---
 
 # Affirm Holdings — SEC Filings
 
-_Updated: November 23, 2026_  ·  Filer for [[affirm]] (AFRM)
+_Updated: November 30, 2026_  ·  Filer for [[affirm]] (AFRM)
 
 ## Financial trends
 

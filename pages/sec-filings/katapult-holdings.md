@@ -4,14 +4,14 @@ type: sec-filing
 competitor: [[katapult]]
 parent: Katapult Holdings
 ticker: KPLT
-count: 55
-created: 2026-11-23
-updated: 2026-11-23
+count: 56
+created: 2026-11-30
+updated: 2026-11-30
 ---
 
 # Katapult Holdings — SEC Filings
 
-_Updated: November 23, 2026_  ·  Filer for [[katapult]] (KPLT)
+_Updated: November 30, 2026_  ·  Filer for [[katapult]] (KPLT)
 
 ## Financial trends
 
@@ -45,6 +45,7 @@ _Quarterly, from SEC XBRL company facts._
 
 | Form | Filed | Period | Document | Local |
 | --- | --- | --- | --- | --- |
+| 8-K | 2026-11-30 | 2026-11-25 | [EDGAR](https://www.sec.gov/Archives/edgar/data/1785424/000178542426000012/kplt-20261125.htm) | [file](../../sec-filings/katapult-holdings/2026-11-30_8-K_0001785424-26-000012.htm) |
 | 10-Q | 2026-11-13 | 2026-09-30 | [EDGAR](https://www.sec.gov/Archives/edgar/data/1785424/000178542426000009/kplt-20260930.htm) | [file](../../sec-filings/katapult-holdings/2026-11-13_10-Q_0001785424-26-000009.htm) |
 | 8-K | 2026-11-12 | 2026-11-12 | [EDGAR](https://www.sec.gov/Archives/edgar/data/1785424/000178542426000003/aan-20261112.htm) | [file](../../sec-filings/katapult-holdings/2026-11-12_8-K_0001785424-26-000003.htm) |
 | 8-K | 2026-10-02 | 2026-09-30 | [EDGAR](https://www.sec.gov/Archives/edgar/data/1785424/000110465926113271/tm2625971d1_8k.htm) | [file](../../sec-filings/katapult-holdings/2026-10-02_8-K_0001104659-26-113271.htm) |

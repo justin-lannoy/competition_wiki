@@ -3,13 +3,13 @@ title: Uown Leasing — Recent Coverage
 type: news
 competitor: [[uown]]
 count: 4
-created: 2026-11-23
-updated: 2026-11-23
+created: 2026-11-30
+updated: 2026-11-30
 ---
 
 # Uown Leasing — Recent Coverage
 
-_Updated: November 23, 2026_  ·  News & PR for [[uown]]
+_Updated: November 30, 2026_  ·  News & PR for [[uown]]
 
 ## Coverage
 

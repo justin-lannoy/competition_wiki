@@ -550,6 +550,16 @@
       "description": "8-K",
       "local_file": "2026-11-12_8-K_0001785424-26-000003.htm",
       "summary": ""
+    },
+    "0001785424-26-000012": {
+      "form": "8-K",
+      "filing_date": "2026-11-30",
+      "report_date": "2026-11-25",
+      "accession": "0001785424-26-000012",
+      "primary_doc": "kplt-20261125.htm",
+      "description": "8-K",
+      "local_file": "2026-11-30_8-K_0001785424-26-000012.htm",
+      "summary": ""
     }
   },
   "financials": {

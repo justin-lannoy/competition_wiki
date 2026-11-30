@@ -5,13 +5,13 @@ competitor: [[american-first-finance]]
 parent: FirstCash Holdings
 ticker: FCFS
 count: 52
-created: 2026-11-23
-updated: 2026-11-23
+created: 2026-11-30
+updated: 2026-11-30
 ---
 
 # FirstCash Holdings — SEC Filings
 
-_Updated: November 23, 2026_  ·  Filer for [[american-first-finance]] (FCFS)
+_Updated: November 30, 2026_  ·  Filer for [[american-first-finance]] (FCFS)
 
 ## Financial trends
 

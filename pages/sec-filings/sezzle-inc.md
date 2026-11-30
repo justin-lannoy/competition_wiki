@@ -4,14 +4,14 @@ type: sec-filing
 competitor: [[sezzle]]
 parent: Sezzle Inc.
 ticker: SEZL
-count: 63
-created: 2026-11-23
-updated: 2026-11-23
+count: 64
+created: 2026-11-30
+updated: 2026-11-30
 ---
 
 # Sezzle Inc. — SEC Filings
 
-_Updated: November 23, 2026_  ·  Filer for [[sezzle]] (SEZL)
+_Updated: November 30, 2026_  ·  Filer for [[sezzle]] (SEZL)
 
 ## Financial trends
 
@@ -41,6 +41,7 @@ _Quarterly, from SEC XBRL company facts._
 
 | Form | Filed | Period | Document | Local |
 | --- | --- | --- | --- | --- |
+| 8-K | 2026-11-24 | 2026-11-18 | [EDGAR](https://www.sec.gov/Archives/edgar/data/1662991/000166299126000194/sezl-20261118.htm) | [file](../../sec-filings/sezzle-inc/2026-11-24_8-K_0001662991-26-000194.htm) |
 | 8-K | 2026-11-10 | 2026-11-09 | [EDGAR](https://www.sec.gov/Archives/edgar/data/1662991/000166299126000173/sezl-20261109.htm) | [file](../../sec-filings/sezzle-inc/2026-11-10_8-K_0001662991-26-000173.htm) |
 | 10-Q | 2026-11-05 | 2026-09-30 | [EDGAR](https://www.sec.gov/Archives/edgar/data/1662991/000166299126000171/szl-20260930.htm) | [file](../../sec-filings/sezzle-inc/2026-11-05_10-Q_0001662991-26-000171.htm) |
 | 8-K | 2026-11-04 | 2026-11-04 | [EDGAR](https://www.sec.gov/Archives/edgar/data/1662991/000166299126000169/sezl-20261104.htm) | [file](../../sec-filings/sezzle-inc/2026-11-04_8-K_0001662991-26-000169.htm) |

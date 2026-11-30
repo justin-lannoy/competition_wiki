@@ -2,21 +2,26 @@
 title: American First Finance (AFF) — Recent Coverage
 type: news
 competitor: [[american-first-finance]]
-count: 210
-created: 2026-11-23
-updated: 2026-11-23
+count: 215
+created: 2026-11-30
+updated: 2026-11-30
 ---
 
 # American First Finance (AFF) — Recent Coverage
 
-_Updated: November 23, 2026_  ·  News & PR for [[american-first-finance]]
+_Updated: November 30, 2026_  ·  News & PR for [[american-first-finance]]
 
 ## Coverage
 
 | Date | Signal | Source | Headline |
 | --- | --- | --- | --- |
+| 2026-11-27 | — | Yahoo! Finance Canada | [FirstCash Holdings, Inc. (FCFS) Stock Price, News, Quote & History](https://news.google.com/rss/articles/CBMiUkFVX3lxTE8zTHV4WDlOZE1peGZzZzkxZlY3Vm9NLU9OSTZob2FHUmtnMXZ2cVBzVTl3ZHEyaGZxRnUzSDBfVVFGNlFPNTBuRVVhSWNuRUxsekE?oc=5) |
+| 2026-11-26 | — | Yahoo Finance Singapore | [FirstCash Holdings Inc (FF60.MU) Seasonal returns chart - Yahoo Finance](https://news.google.com/rss/articles/CBMiZkFVX3lxTE5tTHlhb3hxaUZJOGFyaHBDaHU1VFoyNWRUZy0yTGRhWkFOYTJHODNqc3kwSXd5R2ltN2Utc3M0Qno5blZYRnFOYnN5UGNXUHlndC1mQUh0MXlzb1huNHdYRzZ4RFhCUQ?oc=5) |
+| 2026-11-26 | — | Yahoo! Finance Canada | [FirstCash Holdings, Inc. (FCFS) Stock Forecasts](https://news.google.com/rss/articles/CBMikwFBVV95cUxQWkk4Q2hVU0RnX1dkWi11bnBUQ0FUZ09vOVk4U0FDdlRWSEZOQWhkTWc4MmJVUFRzUGRjY2NFVnlCMGd2N2xIMVJsbDl6SXZRNmQ4ZktOeFRMYmYtNHdEWFNKS0hHejBES0twUVpyQmljYkZMa0NsUHgzRW9sb3VBV0VUTXVWREZ3TUw2YmI5NzhjaDQ?oc=5) |
+| 2026-11-24 | — | Quantisnow | [FirstCash (FCFS) stock price, news and earnings](https://news.google.com/rss/articles/CBMiUEFVX3lxTFA3eGxzdGtrNWJtVE1LTFBuSHVZaDlid3pEdGQxY01TbEViWDVXX09tajVqQjFhQkpScGNURS05MkJhTGsxcXpSRGl5b0JXd0NW?oc=5) |
 | 2026-11-19 | — | Yahoo Finance | [FirstCash Holdings, Inc. (FCFS) Stock Forecasts](https://news.google.com/rss/articles/CBMijwFBVV95cUxPSC15S3JOMDFFNmhZNGNIRHktYUhDbjNFSDFaQ2ZhM01JdnhIUVlBRkdRNlhOXzVlLWtWa0h6MFMwaGdRblRkeDREUVV5dnVrZ3lYblNCYWxpWkVIWGJid0w0M0o2cmNScDFzSFpHUWI0MTZpZDBPbkNSTlJ3bl9KNWpWVVpySkgyNVVJMkRVMA?oc=5) |
 | 2026-11-16 | — | Quantisnow | [FCFS: FirstCash Holdings Inc. filed SEC Form 8-K: Regulation FD Disclosure, Financial Statements and Exhibits](https://news.google.com/rss/articles/CBMirgFBVV95cUxOVmtyRWVvUjc5TW9BSVl4a21RbXFWcTZRTENzWGhFaVRCU1pJVTJDUTJFTmRaSHIyOFJ5UnZfU0RUU3VlTW5PM2ZlaUtUQTA5X0FWV19DVHJISWR2SHdHOW53bGtzRlVQclp0ZkN2V0g3SHc2NENTS0RiSTBjNjJ4SWdpdm5oSEQyV2NqRWF3VUFZSEJlRFlpU09GLVBKTlh3UDlUMlpyTGxlQklDRHc?oc=5) |
+| 2026-11-16 | — | Investing.com Canada | [Form 8K Firstcash Holdings Inc For: 16 November By Investing.com](https://news.google.com/rss/articles/CBMiqwFBVV95cUxQWFBTNlJkUGJ6V0JINVF3ejFRcG1YQnd3eWJnZGpLYnVqM2FTNFRPZWdNdVN5ZlFWWlpkQ1RmenB6MmJ4VjlsMVVueEV6ekdSOGN4eXpNN1JvQXlFdXBONEM3ek45c0I0dUUyUzJHd0FGeE9OLUJaWDZGQ1o2M3FpeFVhZllrejdsQVkxMnU2TURoRTBCdkE1YjJoZFk1RjBNNXJTcExfWnl0NmM?oc=5) |
 | 2026-11-12 | — | Simply Wall St | [FirstCash Holdings (FCFS) Stock Could Be Fully Priced After Profit Questions](https://news.google.com/rss/articles/CBMi5gFBVV95cUxPNW1VaktORENyb1Rfc3FqMGhuT2dJNm83T2dvTmozaFdvNVlMZGhlWHVYRlpHWG5qZkZNdHVTb0FRcXFING0yRHA4OEhRdS1Fd19RWXVVM2o5M0xUVGVHbjY4cUdJbHlTNG5VSGM3QlFfV2MwdVd6VWpocHdOY25PWDdiUkVoaHFMb0hpMnppRjNnVHlOYkc4dDQxZWo3ekROSFBGc0RnT3B2TUs5Zzgwa0xPTG92N1pwNFV5eDZvdXZNLXBtVkNkenplQ3hhU0ZQRWplNnBRWnAtdnRtbmtBbDFhNnhXd9IB6wFBVV95cUxPcF96QlhkUWxKWkNmMXVEaWotNHlHYlg1aHhFY1lXbWtUWFF5bGRtczZhVUdZQTNvTTNyNWpid1F4SGdENUhtQ2h6WG9pOFZpc3JLcGdOdlNHSmYtbmNOVWRLZUZmM2UzSEJLZXZoN0F1YXQtaG5LWkVkVHhPa2N0YVdONVBNM2xaNFJaeV90Mk5tOWUxTlJvbWh4RVdDbXQ4WXFWbUd2N3R5Y0Jka3d2RjQzU2JVTm1DWlpEMWo5UjE3aWZNNDQyLWxRSGJ5R0hQdktjOEUzMWdyODZkX204QnpMNnZpVUJCSktF?oc=5) |
 | 2026-11-11 | — | Yahoo Finance | [FirstCash Holdings (FCFS) Faces AFF Pressure As Valuation Looks Pricey](https://news.google.com/rss/articles/CBMinwFBVV95cUxOTGp2ZGMzY0p4OHpOSUxDaDNWb1Qyd3kzeXRuZWZCZXN1VDJxeEFPOUwxVTdHWGM0bFE0V2Noc19VSjVnVEQ3UEI1eUtJcWptbW5mbjBrMkpwNEREUXBzaFV2STlxX3pXNVNna2RZanZmZlRZOUxrYUozamphaGdsUXVscXVpTXgzb1lpYUtRWElMRkxBNUhaN3M3UkRxYWM?oc=5) |
 | 2026-11-11 | — | Simply Wall St | [Will Shareholder Investigation Change FirstCash Holdings (FCFS) Narrative](https://news.google.com/rss/articles/CBMi5gFBVV95cUxOUWo0TnNwTmIzQTBDZXk2SlBGQzkxMTlkaWVfa0pFTllVSEZibjF3b0dROERVbWlmUWJybmg5Ni1Ta241QllqcGRjT3dpNnJ0Z3B6aUh1Ry1WM3VYWF9abmk5MHBpeWxraTd4ODJNVDBBdUJrbFNLLUZxSFQyNTNuLUJNUE9rRGRVd2VDRDFEb3QzX183UWtHRTVMSDg3a202MTRhcTAxWkJ4VFQ5ZTJrOWl2Y3VlYlNhNFFvbUp1V2ZwOE5IWWhVVmYyQ1AwQU15VVY1cGsxMExFNzlfTExaVG15T2NxZ9IB6wFBVV95cUxQdk5KeWE2TVd6c0dySFhRWGJDVWxSZm1USzdfREhoaFppV1FuQlJ2YlRncWQ2OVFiWm54em1jUjdzQ2t6bl9GNEJrcTk3cTZUeWpSVndJU2tFek1zLWRzSFU0bGFWZVdvVVl6MWZXODlkM3RwLXNySDVkb0hSbVNhVEhDRXBNQlNYN0NTTlE0QXJwWVotRHZqYUhkVDVKYWxJNFVtemxYTFdmSGF1RU1DWlhodERQclJMUmlMZ2Jpc3FUZkRFMTlpSVQzY0ExbVhyODd4emxmZG5pMDUtS2Y0YmFqVG1sRDYzalJR?oc=5) |

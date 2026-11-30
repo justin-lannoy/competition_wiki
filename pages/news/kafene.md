@@ -3,13 +3,13 @@ title: Kafene — Recent Coverage
 type: news
 competitor: [[kafene]]
 count: 21
-created: 2026-11-23
-updated: 2026-11-23
+created: 2026-11-30
+updated: 2026-11-30
 ---
 
 # Kafene — Recent Coverage
 
-_Updated: November 23, 2026_  ·  News & PR for [[kafene]]
+_Updated: November 30, 2026_  ·  News & PR for [[kafene]]
 
 ## Coverage
 

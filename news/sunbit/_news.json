@@ -65,7 +65,7 @@
       "title": "Sunbit - 2026 Funding Rounds & List of Investors",
       "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOQU4tb1N6cWhYa2REQ1RYQV9mNGlmcFdQTlhIOEUtV0RwSE0tTTI0RllqaGJJeW5WTk41c0tkTUFLS2sybloxOWZSbVhzRElYWlprTTB4akhzenB0RVVtbkVYVFo4RktjQzczMHFTLWw1VTZhUWsxZzRGS0l1bnN3c2RiMGE2RDV0bjVxdTZpdWNnVERlV2ljcXpOaXIyME5XaEdoTkdudnY?oc=5",
       "source": "Tracxn",
-      "published": "2026-05-15",
+      "published": "2026-11-18",
       "feed": "google-news",
       "snippet": "Sunbit - 2026 Funding Rounds & List of Investors Tracxn",
       "summary": "The headline and snippet are too thin to extract any meaningful details \u2014 no round size, stage, investors, or terms are mentioned; this appears to be a directory/index page rather than a news event.\n\nSignificance: low \u00b7 Category: funding",
@@ -431,6 +431,78 @@
       "published": "2026-11-10",
       "feed": "google-news",
       "snippet": "Finnish home switches from district heating to bitcoin miner ForkLog",
+      "summary": ""
+    },
+    "bfdb35cb26574f98": {
+      "title": "360 Payments adds Sunbit financing to over 5,000 independent repair shops",
+      "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPV2hveDlwaVdlLVdJM3A3aTdRVXRiWDZJRExPSkRDY3h5NFFHR3BGNGVjNXdES01lalZubGJ4SmNCZTJFa1FXOHRmbWpfcURmUThGa1FQMGJHZnRGNnNDR2g1cUVZM24yWEI3dzM5NHhqRlhBWEpVT2x3bVMxYXE2b1dlRDdGbjc4dnRDWk5VbFJMY2daZ25XLXdrVkkzNHpHT29ETDRIYlBxQUVjbkpNY0lpNzdLcGZ0YllCVzQwT0hLbTFuRUlaUExXMVJVejY5cGtzcUpYM3Y5TjVOSUxSYTZaajE?oc=5",
+      "source": "Aftermarket Matters",
+      "published": "2026-11-25",
+      "feed": "google-news",
+      "snippet": "360 Payments adds Sunbit financing to over 5,000 independent repair shops Aftermarket Matters",
+      "summary": ""
+    },
+    "4ae129a7625ecd7b": {
+      "title": "360 Payments Adds Sunbit Financing Across More Than 5,000 Independent Auto Repair Shops",
+      "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxNU2owOERLeWk0Smt2SE9aanh4S0tCZ0JsakJpMGRKTnpMODRCYS0zUGF3LVBpZmw2R1p3TWdHc29GenF4N0N1YkRMR1JOWXFlV3dpMXFxQkI4WG5fWmwtOXZTdXR0SHV6SWVUVHBfZ2J1U2wzUFNRZ21pR0xFaElKZllvLURDcTZyWkRwNTV5VTNoX0JUcGUxcVFqVG1vSjFGZXBxWkthSm5kY2pheTlDek5YV1NuUzFPWDJvNF9PS1RacnFvTlZDOF9oT1NzeDFjclhVbktEQ2FUZDQwOXdOczFNN1BxSFlfZWR1bHZwMUJjQy0wcU9DSG1xWDd0T3JjWDRj?oc=5",
+      "source": "Eagle-Tribune",
+      "published": "2026-11-19",
+      "feed": "google-news",
+      "snippet": "360 Payments Adds Sunbit Financing Across More Than 5,000 Independent Auto Repair Shops Eagle-Tribune",
+      "summary": ""
+    },
+    "a889f0fdc42ba655": {
+      "title": "360 Payments Adds Sunbit Financing Across More Than 5,000 Independent Auto Repair Shops",
+      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNNXo3R3lZeGRXRXQzRnBJN1Y4OXBtakMzRk03RVBwMm5oVFhicjZqbG44Z2FHVEZPSVg5aHJtcTU4TnZ5X0tUdEVvaTUtUTBFSkVOaTVjeERlQzk4V2lmdTNQck9qUW1QdEU0YVhPMWV1WFEwSEJMclpabTAyc0pJZWVXMnZYQkZxNnd5ZDhPVXZIYVNnQ05CM2VNZUJlcEUwakJMamplYVVhaC1xeUhoRlp2ZUoxTzdPU1ZUWV9QQUhUM0ZEek5BVDlld0V2LXRzaU1sWlBFcjAwdjg?oc=5",
+      "source": "Business Wire",
+      "published": "2026-11-19",
+      "feed": "google-news",
+      "snippet": "360 Payments Adds Sunbit Financing Across More Than 5,000 Independent Auto Repair Shops Business Wire",
+      "summary": ""
+    },
+    "ad26fc0d58a10dbf": {
+      "title": "Sunbit to Enter Personal Loans in 2027 Along Its Growth Journey: NYSE Content Update",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPYXdHRVdFSTFBckQzQWhZUDlwZW5fWnNxVTlyVjFJdVZEcnRaZ0Z5Z0lPYWVlMFI1WkZSMXpfTnVrdFJqeTJENFdFVXU4eXZHelNERE9td1d1ZXVHcDBEMDRtaHpvb3lhOEhlcnEwSDBGRmxwLXdKeXhfUk5aMWdxQmhSbzNMU3JhcFlHTnZsWkE4MENseG8tS21SdFFTUQ?oc=5",
+      "source": "Yahoo Finance",
+      "published": "2026-11-18",
+      "feed": "google-news",
+      "snippet": "Sunbit to Enter Personal Loans in 2027 Along Its Growth Journey: NYSE Content Update Yahoo Finance",
+      "summary": ""
+    },
+    "a3f75e2833206515": {
+      "title": "Sunbit to Enter Personal Loans in 2027 Along Its Growth Journey: NYSE Content Update \u2013 Company Announcement",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOV0R0X3VUdHFKZGt3T19TVHRkSGhnQ1VLWjl5UWpGMUN1T2JiSkhLdG9kWUMtbVJKdllkWXRvWlozN2E2TVJEeGp6WUR0Y1d6dU9VTG85TEgySnM3cGJqOTIzSjNybjVKOEpOVE1RbU0tSHZUc2JMRTdQOEZYM2JqRzJNQndVNTFYMkh1ejhKOW5TSDN1bmNWTg?oc=5",
+      "source": "Financial Times",
+      "published": "2026-11-18",
+      "feed": "google-news",
+      "snippet": "Sunbit to Enter Personal Loans in 2027 Along Its Growth Journey: NYSE Content Update \u2013 Company Announcement Financial Times",
+      "summary": ""
+    },
+    "848dfa646eaf024d": {
+      "title": "Sunbit Leverages Proprietary AI to Maintain 90% Approvals of Applicants With No Fees",
+      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQSFVncE4zQU1mMGRxZ2ZVWDBiRW9VRnQwZFhpRGU2amdvdHJEczFBM0RKVVhwSlNQVl85cUZEYmJ1VURlUzByYmJ6WGwxZ1NpWFRhSTFXX2FMYllwcVFBSnBHV2JoUzBCWU9zY2lvUVhpOGtBcGVMM3lIcExaTFktcFQzajFhbGJwbzhXNWx3eGtUVnQ5dkMzMkFHODU4U2FDN0xiMDFhVnhaTnRHamt2M0hVemdEdHNuNWVVWTB2Y0xXbTlfNFVmVkJqejczNjVDY1RqaEl3SQ?oc=5",
+      "source": "Business Wire",
+      "published": "2026-11-18",
+      "feed": "google-news",
+      "snippet": "Sunbit Leverages Proprietary AI to Maintain 90% Approvals of Applicants With No Fees Business Wire",
+      "summary": ""
+    },
+    "cd59546ec6c22a63": {
+      "title": "Bitcoin Miners Heat Finnish Homes",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxObWliS1BfbXhFWWY3YXRaNmQ0UEE2alIyOElIU0daV1FqdFNsdXc2d1ZDcm1CdktfQWhQRUxrWkw0UUJxeEpyX3l3ZGx6TnozYUZWc1Vic3RTN0NSQUVGZ3RteU5nYk94eWd3UUZOcFhJXzZVd2xnRG9kRXJSdUs4N2hsRzdEN0Q2Z1E?oc=5",
+      "source": "Wisevoter",
+      "published": "2026-11-09",
+      "feed": "google-news",
+      "snippet": "Bitcoin Miners Heat Finnish Homes Wisevoter",
+      "summary": ""
+    },
+    "b494f0d1a6e116bf": {
+      "title": "Sunbit Adds Three Senior Leaders from PayPal, LendingPoint and LendingClub",
+      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNSmFRcTRBRkRrR0RxSVgzeS1LSUtFb2RPZ2dfQ1Z4WjVJakthUjVwY3BPbEktMWJuUThzZFJPRkZYX05kMzVtVGkxYlJvLWlxMjZRS1RGTW9yc19SUzB5dTR4VmFBNndGS3V0YXBONVJqLXRQWU1DTExuYjQ1dG90b1VlRE5sM1JPcVZTWndiR01OQjhWTzhjSjhVODdhVWRSb2Q1RkNMa3V1bkh4SlIwcEdVOUNkU2RCY0RqbEpSNDNlMDJwSWVMbG13?oc=5",
+      "source": "Business Wire",
+      "published": "2026-10-08",
+      "feed": "google-news",
+      "snippet": "Sunbit Adds Three Senior Leaders from PayPal, LendingPoint and LendingClub Business Wire",
       "summary": ""
     }
   }

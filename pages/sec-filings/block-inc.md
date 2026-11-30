@@ -4,14 +4,14 @@ type: sec-filing
 competitor: [[afterpay]]
 parent: Block, Inc.
 ticker: XYZ
-count: 32
-created: 2026-11-23
-updated: 2026-11-23
+count: 33
+created: 2026-11-30
+updated: 2026-11-30
 ---
 
 # Block, Inc. — SEC Filings
 
-_Updated: November 23, 2026_  ·  Filer for [[afterpay]] (XYZ)
+_Updated: November 30, 2026_  ·  Filer for [[afterpay]] (XYZ)
 
 ## Financial trends
 
@@ -45,6 +45,7 @@ _Quarterly, from SEC XBRL company facts._
 
 | Form | Filed | Period | Document | Local |
 | --- | --- | --- | --- | --- |
+| 8-K | 2026-11-27 | 2026-11-27 | [EDGAR](https://www.sec.gov/Archives/edgar/data/1512673/000119312526480257/d66844d8k.htm) | [file](../../sec-filings/block-inc/2026-11-27_8-K_0001193125-26-480257.htm) |
 | 10-Q | 2026-11-03 | 2026-09-30 | [EDGAR](https://www.sec.gov/Archives/edgar/data/1512673/000162828026069524/xyz-20260930.htm) | [file](../../sec-filings/block-inc/2026-11-03_10-Q_0001628280-26-069524.htm) |
 | 8-K | 2026-11-03 | 2026-11-03 | [EDGAR](https://www.sec.gov/Archives/edgar/data/1512673/000162828026069513/xyz-20261103.htm) | [file](../../sec-filings/block-inc/2026-11-03_8-K_0001628280-26-069513.htm) |
 | 8-K | 2026-11-02 | 2026-10-28 | [EDGAR](https://www.sec.gov/Archives/edgar/data/1512673/000119312526443728/d180541d8k.htm) | [file](../../sec-filings/block-inc/2026-11-02_8-K_0001193125-26-443728.htm) |
