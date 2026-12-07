@@ -3,13 +3,13 @@ title: Koalafi — Recent Coverage
 type: news
 competitor: [[koalafi]]
 count: 10
-created: 2026-11-30
-updated: 2026-11-30
+created: 2026-12-07
+updated: 2026-12-07
 ---
 
 # Koalafi — Recent Coverage
 
-_Updated: November 30, 2026_  ·  News & PR for [[koalafi]]
+_Updated: December 7, 2026_  ·  News & PR for [[koalafi]]
 
 ## Coverage
 

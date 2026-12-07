@@ -5,13 +5,13 @@ competitor: [[bread-financial]]
 parent: Bread Financial Holdings
 ticker: BFH
 count: 82
-created: 2026-11-30
-updated: 2026-11-30
+created: 2026-12-07
+updated: 2026-12-07
 ---
 
 # Bread Financial Holdings — SEC Filings
 
-_Updated: November 30, 2026_  ·  Filer for [[bread-financial]] (BFH)
+_Updated: December 7, 2026_  ·  Filer for [[bread-financial]] (BFH)
 
 ## Financial trends
 

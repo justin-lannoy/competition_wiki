@@ -2,23 +2,28 @@
 title: Sunbit — Recent Coverage
 type: news
 competitor: [[sunbit]]
-count: 55
-created: 2026-11-30
-updated: 2026-11-30
+count: 60
+created: 2026-12-07
+updated: 2026-12-07
 ---
 
 # Sunbit — Recent Coverage
 
-_Updated: November 30, 2026_  ·  News & PR for [[sunbit]]
+_Updated: December 7, 2026_  ·  News & PR for [[sunbit]]
 
 ## Coverage
 
 | Date | Signal | Source | Headline |
 | --- | --- | --- | --- |
+| 2026-12-04 | — | StreetInsider | [Sunbit Strengthens Leadership Team for Next Phase of Growth, Naming Eric Watson Chief Legal Officer and Itai Perry Chief Accounting Officer](https://news.google.com/rss/articles/CBMipgJBVV95cUxQV1hJUXMxdFJDdDE3UjRsdDJ3eE5NT1lTYVh1djl1QlMxZGl0VjRxRXQ2X0FKb290U2NVa09TZ053a1VsSFZDNXdDY1NTbncyc09Wcmt0VGY1TmRYQ09qQkI5Wm9TZkZUMGlfQVlZcHI3Y0FqUllCTUZ0VTNGWGgwaTNtMUhuZDNDRHhJcmNWN05UUE1ieFBydTkyeVJPTUFsMnlnb3pUc3Bhcl96cnlqc0Izd0FZSEU0dDNyWXpKSGdOb2NWaklXblllMnRRQ0JPWEVKNVBxemtsakhjb3JtQlR4Y2R5cGd1SnNXWFhKZjVZX21BRGktcmZEaVI3VnFBYmpOV3NYWlI2bmRaXzJaSld4SldlY0Z5WU1pYmlVVmpyY0JWd2c?oc=5) |
+| 2026-12-03 | — | Law360 | [Growing Sunbit Adds New CLO As GC Moves to Strategy Role](https://news.google.com/rss/articles/CBMivAFBVV95cUxQR1BnT2lfUzJLNWFDWmdKYVQ0N1RBdkk4eWlxbkZfR0c4d05jVHhvYmhkeTNLbkJBeGpRUGJscFBaTm51bWEyb0ptRDVKYlEycTl5aU1rZXB6OWRMX2gzdkJLMnMtX3MwR0w3S3JPM01ab3lMV1d4eHEzcHVtQ3BseGdzbTBoc3V6TUFCMi12OUlRT1BtY2NoQ1JwWHBlSGJ6cTBQcG53dHdnd1VleEYyYVlnMkZwWmlZRy1MYdIBXkFVX3lxTE5Vck1JODhYeEtnS3hhNGpUQXJjY2FwZ1FoODVLcER1ajZFZGFENVBkT1ZqZy1BaENpaDlRRlFfYlBzMmI1RFZ4dEtSOHo2amZ6LU9YemZSbXhHWGpIdmc?oc=5) |
+| 2026-12-03 | — | Law.com | [Fast-Growing Fintech Sunbit Taps Former Pagaya Legal Chief as CLO](https://news.google.com/rss/articles/CBMirgFBVV95cUxPNlhxUXNCNE9DdHlhSlZ5T0NCM1pPZE9yY2R4YTgzdDh1Wml6Sm9hYnZGMEl2THl2b3F1MlFnQmhpSG5rb2k0VWVpX1liRy11cnowb0pzY2ZSMm9qLUs3X20wQXJvQlFMVV9hNEdGVFpJZ05wc3JyTHBXVDJCMmFwSFhVczRhTUFBQm9xMV9URlBZVlI0MXo0RXZNbkV0WS1teWxlcG43UVVmdF9rRVE?oc=5) |
+| 2026-12-03 | — | Investing.com Canada | [Sunbit names new CLO, CAO and reshuffles leadership team By Investing.com](https://news.google.com/rss/articles/CBMitwFBVV95cUxNM01EdEpqeUVVeGN2RWpiaGlLNWJpVUVNS0t6OHlFWW1YVHVlNG44VlJXSE1OUkl0bUpvVWdHdTZMcXZPT3ZOQzNUZU9tRVZTbEZNUENtX3BvZG01aG1pUDRwbWVlbU42YW8zbWEzMi1JNl9lVGhCelNDVmVZVWZGT0k0eFVYNDZYN2E0em0yQ0x5WEFGM1E4YXF0dDA4YkJZMWp4ZWFHeUtaN1NoR0l5bGhyQ2hmeHc?oc=5) |
+| 2026-12-01 | — | ADWEEK | [Understand Where the Customer Is (Not Where You Want Them to Be) ft. Shachar Scott](https://news.google.com/rss/articles/CBMiuwFBVV95cUxPOTBpTUFZY01PY010Ulk2dHpsSGo2aGhvdXV2d1pGMmhfeVg5c1RoVjl6VjNPNTJDc3RMLTFtMTllQjdrNlRQMTI0MlJPU2FRVTNHWENNWWcxQnpfenA3QnVDcktzTVNZbzY1d1pQY2R5YjY1Z3U1aVd4WEJ1UEZCSGV6ZW9xeUJoeFNkaDhvcDcyazhoNXhZaWVaZ1RLeEkwRktZWmFvbEFudDhKeWI4QmJGejdLVEhoc1dF?oc=5) |
 | 2026-11-25 | — | Aftermarket Matters | [360 Payments adds Sunbit financing to over 5,000 independent repair shops](https://news.google.com/rss/articles/CBMi5AFBVV95cUxPV2hveDlwaVdlLVdJM3A3aTdRVXRiWDZJRExPSkRDY3h5NFFHR3BGNGVjNXdES01lalZubGJ4SmNCZTJFa1FXOHRmbWpfcURmUThGa1FQMGJHZnRGNnNDR2g1cUVZM24yWEI3dzM5NHhqRlhBWEpVT2x3bVMxYXE2b1dlRDdGbjc4dnRDWk5VbFJMY2daZ25XLXdrVkkzNHpHT29ETDRIYlBxQUVjbkpNY0lpNzdLcGZ0YllCVzQwT0hLbTFuRUlaUExXMVJVejY5cGtzcUpYM3Y5TjVOSUxSYTZaajE?oc=5) |
 | 2026-11-19 | — | Morningstar | [360 Payments Adds Sunbit Financing Across More Than 5,000 Independent Auto Repair Shops](https://news.google.com/rss/articles/CBMi4gFBVV95cUxPamxnQy1odkNGQktfaGQ3aElQYXNHcjBzQzlOWjFFcjktXzFuNXZCSnJXVGZmVEpRb1E2UTJlUkVtaU90RXlaXzRPOHNWYXJkVnRTQzNtcXJ6RnowSF9RdUt6U0dHZ0tSa1haQTVIcGlJMU90SEg0UTlmblVPSkRFTFB2cUtNaHQ5Y3N3WFZrNEViWjZqZGNjZlpuVlRTV2Y1MEt6VDFvZHVjd216cHVFS3dZM1p4RXRQdDdQT0xOODFvcWJRZE9hZUpmdHRuc2RnVnFUaGUwM3JpNlNnOTVjZmZ3?oc=5) |
 | 2026-11-19 | — | Traction News | [360 Payments Adds Sunbit Financing Across More Than 5,000 Independent Auto Repair Shops](https://news.google.com/rss/articles/CBMikwFBVV95cUxQRjNUMV8wTVVPS1dmWWtJUXBmemE4N0pyakRVcWczLUllOExfNHBEakpLZHQwN1FKTUMzbnFrZ250YVZVbHgtZ05HYXdQc3NMeG9wa2ZzWWVYRS04U2loOTEydFRxcGVac053ZVJzaGhxUHBqRlI1YkRvOHJJVVlMNlV4dDRRdXpma1VZM1JvRktJa00?oc=5) |
-| 2026-11-19 | — | qz.com | [Sunbit CEO Arad Levertov expects over $440 million in sales for fiscal 2026](https://news.google.com/rss/articles/CBMieEFVX3lxTE04eW9aMHpMRW5yZERjUmhLWTdqMkduSHB1S19ZRUM5Sm5iTlNlc0tXckdiUXEweFVUMTY4T29mWDdsdVU0SDVHamZNY3pTVzRGZ2pUanI3ZFBzc2JSZ2ZVMldibVJGWEltc3NaMmVjd1NmZHJLTWFYQQ?oc=5) |
+| 2026-11-19 | — | qz.com | [Sunbit CEO on expecting $440 million in 2026 sales](https://news.google.com/rss/articles/CBMieEFVX3lxTE04eW9aMHpMRW5yZERjUmhLWTdqMkduSHB1S19ZRUM5Sm5iTlNlc0tXckdiUXEweFVUMTY4T29mWDdsdVU0SDVHamZNY3pTVzRGZ2pUanI3ZFBzc2JSZ2ZVMldibVJGWEltc3NaMmVjd1NmZHJLTWFYQQ?oc=5) |
 | 2026-11-19 | — | Eagle-Tribune | [360 Payments Adds Sunbit Financing Across More Than 5,000 Independent Auto Repair Shops](https://news.google.com/rss/articles/CBMigwJBVV95cUxNU2owOERLeWk0Smt2SE9aanh4S0tCZ0JsakJpMGRKTnpMODRCYS0zUGF3LVBpZmw2R1p3TWdHc29GenF4N0N1YkRMR1JOWXFlV3dpMXFxQkI4WG5fWmwtOXZTdXR0SHV6SWVUVHBfZ2J1U2wzUFNRZ21pR0xFaElKZllvLURDcTZyWkRwNTV5VTNoX0JUcGUxcVFqVG1vSjFGZXBxWkthSm5kY2pheTlDek5YV1NuUzFPWDJvNF9PS1RacnFvTlZDOF9oT1NzeDFjclhVbktEQ2FUZDQwOXdOczFNN1BxSFlfZWR1bHZwMUJjQy0wcU9DSG1xWDd0T3JjWDRj?oc=5) |
 | 2026-11-19 | — | Business Wire | [360 Payments Adds Sunbit Financing Across More Than 5,000 Independent Auto Repair Shops](https://news.google.com/rss/articles/CBMi2wFBVV95cUxNNXo3R3lZeGRXRXQzRnBJN1Y4OXBtakMzRk03RVBwMm5oVFhicjZqbG44Z2FHVEZPSVg5aHJtcTU4TnZ5X0tUdEVvaTUtUTBFSkVOaTVjeERlQzk4V2lmdTNQck9qUW1QdEU0YVhPMWV1WFEwSEJMclpabTAyc0pJZWVXMnZYQkZxNnd5ZDhPVXZIYVNnQ05CM2VNZUJlcEUwakJMamplYVVhaC1xeUhoRlp2ZUoxTzdPU1ZUWV9QQUhUM0ZEek5BVDlld0V2LXRzaU1sWlBFcjAwdjg?oc=5) |
 | 2026-11-18 | low | Tracxn | [Sunbit - 2026 Funding Rounds & List of Investors](https://news.google.com/rss/articles/CBMiqAFBVV95cUxOQU4tb1N6cWhYa2REQ1RYQV9mNGlmcFdQTlhIOEUtV0RwSE0tTTI0RllqaGJJeW5WTk41c0tkTUFLS2sybloxOWZSbVhzRElYWlprTTB4akhzenB0RVVtbkVYVFo4RktjQzczMHFTLWw1VTZhUWsxZzRGS0l1bnN3c2RiMGE2RDV0bjVxdTZpdWNnVERlV2ljcXpOaXIyME5XaEdoTkdudnY?oc=5) |

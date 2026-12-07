@@ -2,19 +2,22 @@
 title: Genesis Credit — Recent Coverage
 type: news
 competitor: [[genesis-credit]]
-count: 31
-created: 2026-11-30
-updated: 2026-11-30
+count: 34
+created: 2026-12-07
+updated: 2026-12-07
 ---
 
 # Genesis Credit — Recent Coverage
 
-_Updated: November 30, 2026_  ·  News & PR for [[genesis-credit]]
+_Updated: December 7, 2026_  ·  News & PR for [[genesis-credit]]
 
 ## Coverage
 
 | Date | Signal | Source | Headline |
 | --- | --- | --- | --- |
+| 2026-12-07 | — | The National Law Review | [BIG MONEY: Members of Concora Credit TCPA Class Action to Receive $1,056.00 Each!](https://news.google.com/rss/articles/CBMipgFBVV95cUxOdnZCalg5R2VaeVFzNTdMU0c3LUNUQmdTMmpDRWlZVXNnbEhMNGZMbFIxOHdqRGFXYlQ1YU9DQk5Qd2hfbzBuYTd4czJMemhGTEVMNXlEM0YyV1BFZGRiS1JKUmxfejhJMzRFSHktc242N2xfdWp2TDEwdW9mUlZpck9hTnZHZ0E5X1hybE5Ea0dUTUpZOWJycTNadllTMkpIZFFyaWRR0gGrAUFVX3lxTE9JSkl3WWYtQlA0UzRRZUJucUNLSmZ5MDRUUWxaVXNMTWpha1NsNGpKY204THpKTEpRZC1OZ0dzRFpSNjA2LWVFb3gyd05sVE1abktLWEFoQzRhQTJ4WF9RN2NKSGZzQlh4bUFISWJUSVRiM0VDMzhWbFZmR1VGRDN4bjJwUElmRGZCaXUxZWptbXgzdHpXSTJKUGpScl9sQnZlTl9fTmIyczFZRQ?oc=5) |
+| 2026-12-07 | — | TCPAWorld | [BIG MONEY: Members of Concora Credit TCPA Class Action to Receive $1,056.00 Each!](https://news.google.com/rss/articles/CBMisAFBVV95cUxQWXh2bnlBRGg4dzljeEdxMEVqVGpyaVdra3cxYlcweFNmd1NSWnBPTzZqTVdWbVBBd0JVRVpRek5wd3BGdEF1amhqd0JBWHpkT3NjUFoxc3RycHFPUHdtUnpteGhxeDRaMDNVNjVhZHhGa0xtLVVraTBDRXdfaTJxYkg0UXN0VURxX25HNHZXX2ZnbWl6MlVvbHc5TTBYVG5QSmpiUDFlbmhhNDFEaUY5dtIBtgFBVV95cUxPQV9oV081Z1Vtb1FBWTZDTHpfQmJWU3hXdFpSdGowWm1wcFVocmNpbUcwQ1RMb1JKMDJNSGRCVldVQllaTl9ITkFXY0lZdXIxX19yUDBPVXpVdnpxQkt5TVB2TTREcEtUSV81ZjFvam0wZEkza1JMZmFDZlZPR0RFMkVSWVdMRzFpek1wTUhQT2NnR2lWOWRCV1BESi10bC1yR1R4LUktdTZlZ0RHLTV6R19yN3Jtdw?oc=5) |
+| 2026-12-03 | — | Marine News Magazine | [OMS Group's 6,500-Tonne-Capacity Cable Layer Hits Water in Vietnam](https://news.google.com/rss/articles/CBMihwFBVV95cUxOdHdVYno2cmNVSFZDZVJfWXlaelpjZlY1VmI5LXdybTJfZFV4d29NV3BQRXNMTTdZZkRCZGRLQkhfdWY4MDFIWGJMNEswMTY3N0M4OW1Ld2tRdkc3UWNfNWFuWHJRY09SUkJxczktUHJJdnFLWW94T2pUZWhLSUxYYkpxVzBGM2M?oc=5) |
 | 2026-11-23 | — | Payments Dive | [Travel brands aren’t the only ones that benefit from non-prime credit card partnerships](https://news.google.com/rss/articles/CBMitwFBVV95cUxPR28wX3VqXzlNVnhuYWJyZXdDbElvR3BOVnlhMUhKUjNKMW5WY1dNZnBRdVUxR2gxODBnYV9SdVlqQ3doaEV4aGQ1Q1h0Qkk2Zm8waEpuY1NITnI4SnQyNjBiUzRNaGlzdHZaYzN5VDNNSk1TNmNrQzlIZnJ0SFVtZElOZXpILWszbGJFMWEzVjNqZnRsUnF3LVctLVEyUXBvdUlxVEFjS2I5Y3k2V3JNRUZqX2o2U3c?oc=5) |
 | 2026-11-23 | — | Claim Depot | [Genesis Credit Management class action alleges data breach exposed customer data](https://news.google.com/rss/articles/CBMiugFBVV95cUxQdzJzbm9LOW8wZXN0YlNZTWFXRmU1U3BtamJOVEUyaWU3ZHJ0Mi1nWlBuSXVacE9jNFlNcEpQckZTQ1RPd0RmWFRTYmZWU3NUZTRNMmgzNVB4ZTU5RXFwcnRQQWp1VkxZc2lVNG9iU1V2eXh3aWF0RXJMMzJXeHk3REZqTy1YcnZ0d1I5ZkpuU1lsRkEwbEpfc1g3SmZFU1dmbm1yTUlWQVM2MU9pYmlEVzZrSFhJUWlYQVE?oc=5) |
 | 2026-11-19 | — | The Wise Marketer | [What Non-Prime Cardholders Want From a Co-Brand Card](https://news.google.com/rss/articles/CBMiiAFBVV95cUxON3g4eGlHM183UHFlenlTWWhWWlI5UTJ6ZDdnekstaklQOGhFa0JuOHZsZUVlME9tN212UHRNQjJYMF8zOS1ydTAwZFE5eDh6bVVCdllwaHMwbW95ajBrYVFXLW56MmxzWlMxd1Vlb1RqR2FZcThwNGpLYWhmVTl2NHZhS1luWmhT?oc=5) |

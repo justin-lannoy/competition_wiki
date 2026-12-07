@@ -1,19 +1,19 @@
 ---
 title: SEC Filings — Tracker Index
 type: sec-filing
-count: 470
-created: 2026-11-30
-updated: 2026-11-30
+count: 471
+created: 2026-12-07
+updated: 2026-12-07
 ---
 
 # SEC Filings — Tracker Index
 
-_Updated: November 30, 2026_  ·  **470** filings tracked across **11** public competitors.
+_Updated: December 7, 2026_  ·  **471** filings tracked across **11** public competitors.
 
 | Filer | Ticker | Competitor | Filings | Latest |
 | --- | --- | --- | --- | --- |
 | [[affirm-holdings]] | AFRM | [[affirm]] | 35 | 2026-11-05 |
-| [[block-inc]] | XYZ | [[afterpay]] | 33 | 2026-11-27 |
+| [[block-inc]] | XYZ | [[afterpay]] | 34 | 2026-12-04 |
 | [[bread-financial-holdings]] | BFH | [[bread-financial]] | 82 | 2026-11-10 |
 | [[firstcash-holdings]] | FCFS | [[american-first-finance]] | 52 | 2026-11-16 |
 | [[katapult-holdings]] | KPLT | [[katapult]] | 56 | 2026-11-30 |

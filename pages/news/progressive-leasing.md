@@ -2,21 +2,25 @@
 title: Progressive Leasing — Recent Coverage
 type: news
 competitor: [[progressive-leasing]]
-count: 230
-created: 2026-11-30
-updated: 2026-11-30
+count: 236
+created: 2026-12-07
+updated: 2026-12-07
 ---
 
 # Progressive Leasing — Recent Coverage
 
-_Updated: November 30, 2026_  ·  News & PR for [[progressive-leasing]]
+_Updated: December 7, 2026_  ·  News & PR for [[progressive-leasing]]
 
 ## Coverage
 
 | Date | Signal | Source | Headline |
 | --- | --- | --- | --- |
+| 2026-12-05 | — | www.debelegger.nl | [PROG Holdings (PRG) Stock Price, Chart & Analysis](https://news.google.com/rss/articles/CBMiU0FVX3lxTE84ZU5MY21aaWt2enFibkMydHdjbUlnMWJYX2xNMTE4UkpCbnNicE1KbS1sbjBrYkhyTXlna2R5Uk1HdmhEaDhBTlZ1blRqZkpVbkow?oc=5) |
+| 2026-12-03 | — | Yahoo Finance | [PROG Holdings, Inc. (PRG) Stock Forecasts](https://news.google.com/rss/articles/CBMikAFBVV95cUxOQ0R4Q1NVeU9XcXNRTlNpOEpWY3VVNjN6YVlaa3pVenlRaWphdjFDMHpKUUJ2eUtUemN1VG9PQzBpeVlWYlhnZnpXVUNfWnQ2TDA0NlhZNGpKM21yQ1NQWE1wZmhMeHlyb1VQblM1ZkFEN0ZCeEYxcThwRFZhV3RDNjJUNW8wdlVjSXltWnk0NVE?oc=5) |
+| 2026-12-02 | — | Yahoo! Finance Canada | [PROG Holdings, Inc. (PRG) Stock Forecasts](https://news.google.com/rss/articles/CBMikwFBVV95cUxNU2VIZnp3bGZSaGRjVGtpXzk5MDc2a3YxeDdkLW1YcnNnZk5URGlHVUROdDFNQXFaak1aUXR5eURjUk5Yc21aWWw0bXhFTGMyQzBqRHBCN3ZZNG1zdXlBTGhBSFhLcXU1NUxmcWxiekZTSUY5VkVMa1JWYUlGQXJyOUdyMzlNSmFfWEgyUndHUGQ4RDg?oc=5) |
 | 2026-11-27 | — | Yahoo Finance Australia | [PROG Holdings (PRG) Up 24.3% Since Last Earnings Report: Can It Continue?](https://news.google.com/rss/articles/CBMie0FVX3lxTE9GTmJKM0Zacno1N0E2WXFDMkZ4bGZEMGxNRlpibXBjZVVPN3k0eFdFMWctNG1vME1yVEs2c2VtU0lJNmJaelpqcy1NRFhCQjNiSTNla0lULURfYjc0b0JDWm1Db2hvM0xkQXVUYmxwZTZLb2NRYXFVZDNhbw?oc=5) |
 | 2026-11-27 | — | Yahoo! Finance Canada | [PROG Holdings, Inc. (PRG) Stock Forecasts](https://news.google.com/rss/articles/CBMikwFBVV95cUxPRjBaSXZzSURqdjU0bjlwNXhKU3I3LWh5QVYtb29TaFlfRFdZR3MwOFJYMkZweDBvM2lBLURDSHhlX083QmlfNEtJY0RYU09FS0FvczNXZFo3bzRwWUpnMnp1dVlneF9VUWJ1U2hDVzVGYzRtbjZNSFFvY1VHVW1HcXRXV01NTnkwRHNyMWE4R3ZUM1k?oc=5) |
+| 2026-11-27 | — | Yahoo Finance | [PROG Holdings (PRG) Up 24.3% Since Last Earnings Report: Can It Continue?](https://news.google.com/rss/articles/CBMikAFBVV95cUxNaEw2YXg4WngzLXZDbV9QaXl5aG9MMXlOU21TN2tZcWVzVk5OX09KeUJWaEVKVl9RTHRiQi1YV1BYdENzVzNaU2szYlhhaTFxYzNvWXVCdnZINXMwZ3Boa1BmV2lNWDVhQW1vaElGVGlpY29PaDJyRFR5cDNTSkZ6UVV6U1Q3UEFmVkZXM2p2YjQ?oc=5) |
 | 2026-11-26 | — | Yahoo! Finance Canada | [PROG Holdings, Inc. (PRG) Stock Price, News, Quote & History](https://news.google.com/rss/articles/CBMiUEFVX3lxTE1PcFVPUmQ0N1NkYzJxbDdja3UtaGJMM0w3MHdlZ21NanFJNVRiT2NhZ2hmckpWenM2ZUR5US1yS1NXX0ZkaHZkdHNTR3Uwajd0?oc=5) |
 | 2026-11-26 | — | Yahoo Finance | [Learn Why The Bull Case For PROG Holdings (PRG) Could Change Following Credit Outlook Upgrade](https://news.google.com/rss/articles/CBMikwFBVV95cUxORVZEQktDRFNXTUtQdW9RM3VwUmVZTW5VWFAyc2ExOWZTSV9DYl9XQ0haVVdmT1Q3U0l0SlA0Qmxqek5IUkZDZGdPOTRpbDU0eFh2NVI3VmFaakZEOFgxRlpOdnZlNzhhSDBQenAxVDdBTlBKcnk0SndMeWtPRjdPQl90Ulh4VTBVNWtsRVlrSkEzWTQ?oc=5) |
 | 2026-11-25 | — | Yahoo Finance | [PROG Holdings, Inc. (PRG) Stock Forecasts](https://news.google.com/rss/articles/CBMijwFBVV95cUxQN3FCOW1nQUl3dE5FVzMyX1ppdW1vME16b0lxZG1wYVQ4X2hKWUFqR0pvRFo3R082QTVaNVRhTVJwa2JxcWozY01xUEJpVU9JNDl5NEc2cW81S1ZaeGM3aWdoYk51dE9GNmVnR3prT2g0VWtXYmJKSE1KeG5JTEpyelZMY3RUUFdHZ2FrOTMtWQ?oc=5) |
@@ -34,6 +38,7 @@ _Updated: November 30, 2026_  ·  News & PR for [[progressive-leasing]]
 | 2026-11-06 | — | TradingView | [PROG Holdings declares $0.14 dividend](https://news.google.com/rss/articles/CBMioAFBVV95cUxOOFBFckxsd2Jpb2FlQzRqbmprbUlsQXZQNWFnOWdOZURKaVRpWWhLaURIQkJ1ME9xOGh2V0J6YXNMWVJMLUk1NDNTeDVOS2lMcUtUVXRxRzVDY2hSV1QwLTYtb2Vwc3Ria2NlZXFnZEZudkhPUXhEVVFIN2c1SDVaemIwd3Y0Nk56SHFDQXFoZ2NuaFh0VjJIaXhnVWhNamQ3?oc=5) |
 | 2026-11-06 | — | Yahoo Finance | [PROG Holdings (PRG) Q3 Update Puts Its Undervalued Narrative Back In Focus](https://news.google.com/rss/articles/CBMilAFBVV95cUxPM0JaRU5XUUpKcWFBTXBMalRJTi1Qbzd6b2NmYmROZzR2MW1Bem1qRXZwWU9zcFI2R1NzQWRqSzI2SkpzQ3lQSV9fQkN6cEpraElLR0J2dXBTLW03N25mb1lYTW9GRHZvYl9BMGNDYjk2bHJUcnpLWEh1OHJzVTJrM01aSGM0ODhwd2x2VkowTnFhc0Zm?oc=5) |
 | 2026-11-06 | — | Yahoo Finance Australia | [PROG Holdings, Inc. (PRG) Seasonal returns chart](https://news.google.com/rss/articles/CBMiYEFVX3lxTE5HWmJtZUtuNjZHUEtPNV9jQTBubmU1NEM4UlVPdkpMbXQ0ZlVzeXJQak9ocE12LW5lY0FFMGpxNE5BaXdpVVFuMFlqeU9LWm5kRDlvY3RMVGhwRjdpWkVtbA?oc=5) |
+| 2026-11-06 | — | Yahoo! Finance Canada | [PROG Holdings, Inc. (PRG) Seasonal Returns Chart - Yahoo Finance](https://news.google.com/rss/articles/CBMiYEFVX3lxTE1KXy1PNjQ0U3p1cHJpOWRwXzhpYWhJNno0SDFDcUJ4WktJQ0NDOUFRTXh5VHRXY0stOHJaSDI0YTZwZmRGZEp2NUpWWS1Yc1Z1aV8zLVpnR0R6LUtsaHg1RA?oc=5) |
 | 2026-11-05 | — | Investing.com | [PROG Holdings declares $0.14 quarterly dividend](https://news.google.com/rss/articles/CBMipAFBVV95cUxPTWo0TzBMSDkxRml6MU5zSF94ZjRNT3NmakE4N0ZuRmxuV2swWkZUeU1VanpCT0hFLUpSdUdlVW03S1ZKSEtVUUNKT0JrWW1vZWtXWEFSQTNSNk9WbDZqY2o1ZFlaelkxQnFDcDdJWFctMnhkNTVSOGFDeVBaczFEbXpjM0UxVGU3V3ZDVmlQREZKQk8tWkdpSk4yejhxZm9MTkRGZg?oc=5) |
 | 2026-11-05 | — | TradingView | [PROG Holdings Declares Quarterly Dividend of $0.14 per Share](https://news.google.com/rss/articles/CBMivgFBVV95cUxNbkxrT2Q0OVpjWEFZSVRvUzUyNkFJMGJvbldPOTdnTDd5X3MtclYyZ20tNlVQQU4zWDJhOHh5ejFSbHdSVGU4WWtabFpET2EwaUYzeVlRVl8ySFZYMnpBVHRkcUdVYWdRUV9ZZ2JrTUZkWUplOFgwTnliQ3hsb2MzNXJISHUySWdpa1lxTTNmRzZaMjJ6SmQzX1AxVmxTVXY3Z0U1NFYxYVJqdUUwSTlHdjhGaURUUXlEdmdrRUdn?oc=5) |
 | 2026-11-05 | — | Business Wire | [PROG Holdings, Inc. Declares Dividend](https://news.google.com/rss/articles/CBMimAFBVV95cUxQeDhhT1RwMHN5RGV4VV9uQWRfNkw5LXBNRUNxX0ViWHF4bzJPNDRmRGNGZjVVMTAxSkhEMjlxdW1HOUxURjlKRFM5TGJhX0QxQ0pQR09Ca0J4YlB6TXprUDNkQVB1d2s2OXBpR3pGWDBqUnRNZGdLQVYtZVNwMlIyRm9jdXlZSHdvVS1PZm5OemRJNVdwSzNhZA?oc=5) |
@@ -78,6 +83,7 @@ _Updated: November 30, 2026_  ·  News & PR for [[progressive-leasing]]
 | 2026-10-28 | — | marketscreener.com | [Earnings Flash (PRG) PROG Holdings, Inc. Reports Q3 Revenue $725.8M](https://news.google.com/rss/articles/CBMitgFBVV95cUxPWjdkMEc2TE9qb3YtVm9iZEZXV19VQllnLW9tU1hmU1ZMOUkybVRWby1LRTVpdGtxZkNjdVp0NGVOMnp3VEl4djJEZ2FjQWhHS3NYLUdLUnk4UEJfb05LMXV5V09tMWI3VnhmNHZrbVZNVjZNODN5T0UxeTNFYjl6NzlIN1RPYWZ4ZHYwRElBdXl6RVpYcEk2ZkdUbUNvQWhReE9kSUp2UDB4aktXSXVZMkl5MjFIUQ?oc=5) |
 | 2026-10-28 | — | Investing.com UK | [Form 8K PROG Holdings Inc For: 28 October By Investing.com](https://news.google.com/rss/articles/CBMiowFBVV95cUxNTVZZRGhOazliZ19UdU5BV0psaklXektWN0VIWHkxcHFNYVhjN1dYVmdGZ1FCTEZDRkVhTnZjT0RCT0F4eFZVRXQyN3NHUl9hc3BSeE1ZSVhFejJDbUZJT01ZdUhfVnFsek9yQjVOdmpob2oxQnlncTRDRXBZazJTUVd5Z2haUXAxRnJsdXV5SU45dnFKRVZwLXVIWTdVbC1UUGRn?oc=5) |
 | 2026-10-28 | — | www.tokenpost.com | [PROG Holdings Posts $725.8 Million in Q3 Revenue, Up 25.6%](https://news.google.com/rss/articles/CBMiWEFVX3lxTE4xM0VyN18wZ1hsQ1JSX1BId1BKREZVR0U3VW95TTFvNmxEYVgwUUk2Y290bVlCaEV3cDRPckQ5T1pWc1hFcmFSajBqMkozNGx1cS1pZXJVaV8?oc=5) |
+| 2026-10-28 | — | TradingKey | [PROG Holdings Q3 2026 Earnings: Purchasing Power Lifts Revenue as Core Leasing Profit Falls](https://news.google.com/rss/articles/CBMibkFVX3lxTFAweFBpSTFnUnJsaGdxTVNuRjhjekZiLXRvNFRyeWhMQkhCTEY0aXBvOGMtaC02QTVDYmxUbTAtNk1MWFJOakFtU05lVnFNdF9mbm1ZVW5ybVFjamdfaUk4WmVKYUs3QVJRaS1fVkdB?oc=5) |
 | 2026-10-27 | — | Investing.com | [PROG Holdings earnings in focus as leasing growth faces test](https://news.google.com/rss/articles/CBMiswFBVV95cUxPb0ZqbzJYQ3NlU2o5OGpEWWpyN255RGVYQVpxUmlGTllaSDZXSldxZk44WVVTYU4yMTlFdV9lRjRxVldxTnpFY1huNDV1MTh6ZldZLWwzZDdzbVdhcV9TY1RhcHBHRVVQYWJOUS1ORG5fSFZFa01jQkUyMnNtNmNCby16NUxuRzk4dmhKMEZENDQtZGk5YUhsbldzaUJxdEctekVIOUZXbU42U1A0SVRReHk5Yw?oc=5) |
 | 2026-10-26 | — | Yahoo Finance | [Here’s What Pressured PROG Holdings’ (PRG) Performance](https://news.google.com/rss/articles/CBMipwFBVV95cUxNcE9RclJ1ZG9QZGNRbEhEZ3FzcFVPczM3alByVlF1eHlsNVpfOEZoZzdrLTR5aG1JdmE2ZlVFN01SSWtPQk5rMmNhRnpnd1AxR0h6SzZhOWg0aldGRGk1SEw1bXBSeDNncWQtX3RVYnJIUWdpdzdtd0ZPU1N0N2poRmY4VEtESFRVWUhZbWQ4X2JEMVljMFhSblhEcW5ncGoyQVVTN3NLRQ?oc=5) |
 | 2026-10-26 | — | TradingView | [PROG Holdings Inc expected to post earnings of $1.09 a share - Earnings Preview](https://news.google.com/rss/articles/CBMi3wFBVV95cUxNLW85X3NOTERQejBheVJQSUFnVTh2eXVkZEhOT04yMnVxLWZCSFlTZE5xZTFhWjVGa3pXS2diZ3VJYzFwT1VxQWNVcHN3MVIwQ2JiZl92NTFMcmZiaFlPV3A4N1RaaWxBVmZoX3BaZlFicGxndW53OWhrM0hWRUF0SDg2cHozelN3cWhBamo3M19qbk45ckV5eDh2ZGRPM1VMTXJMdnNPbWlXdS1yWnp2TzdLSTFfTzhLWTFMOGpiMEY4X2dMaUhPT19aVmM2QkM4WF9VbUxwZjdZNjFRN0hV?oc=5) |

@@ -1,33 +1,33 @@
 ---
 title: Competitor News — Tracker Index
 type: news
-count: 3664
-created: 2026-11-30
-updated: 2026-11-30
+count: 3825
+created: 2026-12-07
+updated: 2026-12-07
 ---
 
 # Competitor News — Tracker Index
 
-_Updated: November 30, 2026_  ·  **3664** items tracked across **19** competitors.
+_Updated: December 7, 2026_  ·  **3825** items tracked across **19** competitors.
 
 | Competitor | Items | Latest |
 | --- | --- | --- |
-| [[acima]] | 359 | 2026-11-30 |
-| [[affirm]] | 407 | 2026-11-30 |
-| [[afterpay]] | 329 | 2026-11-30 |
-| [[american-first-finance]] | 215 | 2026-11-27 |
-| [[bread-financial]] | 397 | 2026-11-27 |
-| [[easypay-finance]] | 1 | 2026-07-21 |
-| [[genesis-credit]] | 31 | 2026-11-23 |
+| [[acima]] | 367 | 2026-12-03 |
+| [[affirm]] | 422 | 2026-12-07 |
+| [[afterpay]] | 347 | 2026-12-07 |
+| [[american-first-finance]] | 218 | 2026-11-27 |
+| [[bread-financial]] | 414 | 2026-12-07 |
+| [[easypay-finance]] | 4 | 2026-12-07 |
+| [[genesis-credit]] | 34 | 2026-12-07 |
 | [[healthcare-finance-direct]] | 16 | 2026-11-18 |
-| [[kafene]] | 21 | 2026-10-19 |
-| [[katapult]] | 206 | 2026-11-30 |
-| [[klarna]] | 390 | 2026-11-30 |
+| [[kafene]] | 24 | 2026-12-03 |
+| [[katapult]] | 213 | 2026-12-01 |
+| [[klarna]] | 409 | 2026-12-07 |
 | [[koalafi]] | 10 | 2026-10-26 |
-| [[progressive-leasing]] | 230 | 2026-11-27 |
+| [[progressive-leasing]] | 236 | 2026-12-05 |
 | [[scratchpay]] | 5 | 2026-09-27 |
-| [[sezzle]] | 325 | 2026-11-29 |
-| [[sunbit]] | 55 | 2026-11-25 |
-| [[synchrony-financial]] | 430 | 2026-11-30 |
+| [[sezzle]] | 342 | 2026-12-05 |
+| [[sunbit]] | 60 | 2026-12-04 |
+| [[synchrony-financial]] | 445 | 2026-12-07 |
 | [[uown]] | 4 | 2026-10-08 |
-| [[zip]] | 233 | 2026-11-28 |
+| [[zip]] | 255 | 2026-12-06 |

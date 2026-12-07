@@ -2,19 +2,22 @@
 title: Kafene — Recent Coverage
 type: news
 competitor: [[kafene]]
-count: 21
-created: 2026-11-30
-updated: 2026-11-30
+count: 24
+created: 2026-12-07
+updated: 2026-12-07
 ---
 
 # Kafene — Recent Coverage
 
-_Updated: November 30, 2026_  ·  News & PR for [[kafene]]
+_Updated: December 7, 2026_  ·  News & PR for [[kafene]]
 
 ## Coverage
 
 | Date | Signal | Source | Headline |
 | --- | --- | --- | --- |
+| 2026-12-03 | — | KOHA.net | [Mother in Peja beat and abandoned her 4-year-old and 3-month-old children, arrested in cafe](https://news.google.com/rss/articles/CBMirAFBVV95cUxQZkJrUXdla3lfMU1CLU91SFo4czk5MzFKZ1Q4SzVUOUIySmp1UEwzejM5Y0JTWFVKLXpIVVhfM2ZSWF8xLV9kRkRqWUVHT1F4TXdGRjVTWVM0X015YTZEZ3RSc2pLQkYwSFhtc2tWby1IYkdFY0ZLTFF4YjY3TmhRdmlSSUdTZUYyMU1OUURCUG5xY3JtVDM0X2Q2WW9Ib1pURk9CVURZX1BJUHBw?oc=5) |
+| 2026-12-03 | — | Bota Sot | [The Inspectorate closes a cafe in Shtime for poor hygienic conditions](https://news.google.com/rss/articles/CBMitgFBVV95cUxNVUxzeFYzaGpfNWtfX0phVy1lNmpMVC1LVUJkbzNZbUlVMHZmUzNmQUl2ejc4Q3FaNnR5NFdFNFVfai0xSThQTDdlX1llZFFHVXhvaHBMTUhablI0Y0FlSVpxZVBvZXZjQmJ0ZFdrNF9oRUhxWEU2S2NuR0dRemdtR3J4NlZGWlZILXNXNWpvTlVCZGNFLXVGQXNLWEVnQU5YYk5nREh3N1Z6THhGOVhzX1gtSGlwQQ?oc=5) |
+| 2026-11-09 | — | KOHA JONË | [Kikia clashes with Hoxha: SHISH has turned into a cafeteria for ordinary people](https://news.google.com/rss/articles/CBMipwFBVV95cUxPS0JiNENxbmRZejRMdk5xTDBGMmlLOHQwSnE4UlVTZXpSWFh6c1FsaXZEbmZ4ODJ4bUlKZHFpTUZDTzAweFY1VEdEeDZuYjVJVmtsa0JwdFFsaFo3ZVBiMzNPSEhiT0VvWE5WeWFKZzZUN3JXZ3lEU1QzTGM1QS1OUFlFX3JNZzNsVXBWU0x5YjNnZ1dqMUhGRTVXc2N2TzhMQTQyclB2aw?oc=5) |
 | 2026-10-19 | — | Gazeta Express | [Unusual view from Paris goes viral, couple enjoys drink in cafe while streets on fire](https://news.google.com/rss/articles/CBMixgFBVV95cUxPMFhIVzZ2WFdaM0kzajh4emVXU3NsY0ZjRVdtTEdaM1VDZEhQbzlIVDZFRk9YV3k4cFlGdlZldXNJUDBYR2YzV0N2SDllSFJwWjltUU5pYi1VdjhZYUw2c0lPY2NWR2Z6dmVuNHlET25zRVZzMjJKb25ZamZkRWNVcWx3bGRvSVJCMFBta19raUtFTDZGWFdILWwtRkM3cS12enVUNGhaM2hYcnh5Z3hEcnFZT1F6OS1DRFU1YmlkeVlzTjR0RHc?oc=5) |
 | 2026-10-19 | — | Gazeta Sot | [Tensions in Tirana/ Police enter bars and cafes to escort citizens, but end up leaving empty-handed](https://news.google.com/rss/articles/CBMi3AFBVV95cUxONllPMTBHNDlNakpuUEpNVC1HQlBNT0hfeUZnRjBBOXFXZEhQMEd2a2NVc2dmYWlxQXJLTW16YURaNUVBa3JKWjZYbXBUVHppQW5IaVNMS2F6X2hBTTZ3SXZWYnJCQXE1eDlqUEhZbXVxT3JnY3pvaWMwT05QUHZMNGFEcjBKQVQ3UGdDdlJQbjluNzV1c3JLSWlzOThBYzhhQURTLS14dGJqWnJtSjRkVFE3SVhSX0JnbVJacDFNY0JNMGlTU2dteHA5NUxWNEdVRjYtQXRLSDdkTVI3?oc=5) |
 | 2026-10-19 | — | KOHA JONË | [From Stefan Çapaliku to Fatos Tarifa, 735 educators appeal to Rama: Students are our leaders in the square](https://news.google.com/rss/articles/CBMizAFBVV95cUxNOWpmaTBnN3cybm9HeWFGMmFNTjYyVm1oa0pjaFJLd2dLMjRRdUk4VG5ieFQwQzJXekNyLUZ0VTZFbmFPZkx4RUFPV2tyRHAxNUJVbXVoWlI4QVdhYzdFSWZKbHJEM3dtWEs3ZFlFNHYwSVJySnViQXVtRzZZNFE0SDMtUUtsTHVUeVJmTkd0dTNpSkhsdGo2WVN6WER2UHZERzIwd2hJQmU1QmlZUWl4RUs5RDNxOHdZSjlnVXRjMnFDMW5tdnlJZEUxd0E?oc=5) |
