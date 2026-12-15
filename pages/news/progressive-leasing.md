@@ -2,28 +2,31 @@
 title: Progressive Leasing — Recent Coverage
 type: news
 competitor: [[progressive-leasing]]
-count: 236
-created: 2026-12-07
-updated: 2026-12-07
+count: 239
+created: 2026-12-15
+updated: 2026-12-15
 ---
 
 # Progressive Leasing — Recent Coverage
 
-_Updated: December 7, 2026_  ·  News & PR for [[progressive-leasing]]
+_Updated: December 15, 2026_  ·  News & PR for [[progressive-leasing]]
 
 ## Coverage
 
 | Date | Signal | Source | Headline |
 | --- | --- | --- | --- |
+| 2026-12-10 | — | Yahoo Finance | [PROG Holdings (PRG) Stock May Still Be Cheap On Equity Returns](https://news.google.com/rss/articles/CBMilwFBVV95cUxPVHdySUlrMEtEQnRTZHhiOXdHTGttRWM5dVdOYWRGNFNuM0YxcDNCRmhPYnJQbzdLNkFsVDE2TngxaTdWSUUxNjE4Tjh4TjFlZHpUOFJ1RnAwQmFCdExUZnJDY2otclBmMTlBSV8xS29iQ1V6MFN5dktoOUJ3SW5pVHVjUWF0Y2pNc0V3OEg5Q1ZoQUN5ZFYw?oc=5) |
+| 2026-12-09 | — | Yahoo Finance | [PROG Holdings, Inc. (PRG) Stock Forecasts](https://news.google.com/rss/articles/CBMijwFBVV95cUxNaFJfay05Z1Y5bjFCdi1RckdlWjA0RC1xcFVQaTNZUnVYUlZCXzl6SHZXdmdocWliNnhlSWxUV2Jzc3JNZ3pSbnh6dmlRTE1OV1ZZZVJxRzlybHdEcFZQdHBKZGkwSHZxQmk4b0hUZHJuc1Bua0JUa1hOOWk4RHlqaXlDUGk2M2NtRUZQRzBaQQ?oc=5) |
 | 2026-12-05 | — | www.debelegger.nl | [PROG Holdings (PRG) Stock Price, Chart & Analysis](https://news.google.com/rss/articles/CBMiU0FVX3lxTE84ZU5MY21aaWt2enFibkMydHdjbUlnMWJYX2xNMTE4UkpCbnNicE1KbS1sbjBrYkhyTXlna2R5Uk1HdmhEaDhBTlZ1blRqZkpVbkow?oc=5) |
 | 2026-12-03 | — | Yahoo Finance | [PROG Holdings, Inc. (PRG) Stock Forecasts](https://news.google.com/rss/articles/CBMikAFBVV95cUxOQ0R4Q1NVeU9XcXNRTlNpOEpWY3VVNjN6YVlaa3pVenlRaWphdjFDMHpKUUJ2eUtUemN1VG9PQzBpeVlWYlhnZnpXVUNfWnQ2TDA0NlhZNGpKM21yQ1NQWE1wZmhMeHlyb1VQblM1ZkFEN0ZCeEYxcThwRFZhV3RDNjJUNW8wdlVjSXltWnk0NVE?oc=5) |
 | 2026-12-02 | — | Yahoo! Finance Canada | [PROG Holdings, Inc. (PRG) Stock Forecasts](https://news.google.com/rss/articles/CBMikwFBVV95cUxNU2VIZnp3bGZSaGRjVGtpXzk5MDc2a3YxeDdkLW1YcnNnZk5URGlHVUROdDFNQXFaak1aUXR5eURjUk5Yc21aWWw0bXhFTGMyQzBqRHBCN3ZZNG1zdXlBTGhBSFhLcXU1NUxmcWxiekZTSUY5VkVMa1JWYUlGQXJyOUdyMzlNSmFfWEgyUndHUGQ4RDg?oc=5) |
 | 2026-11-27 | — | Yahoo Finance Australia | [PROG Holdings (PRG) Up 24.3% Since Last Earnings Report: Can It Continue?](https://news.google.com/rss/articles/CBMie0FVX3lxTE9GTmJKM0Zacno1N0E2WXFDMkZ4bGZEMGxNRlpibXBjZVVPN3k0eFdFMWctNG1vME1yVEs2c2VtU0lJNmJaelpqcy1NRFhCQjNiSTNla0lULURfYjc0b0JDWm1Db2hvM0xkQXVUYmxwZTZLb2NRYXFVZDNhbw?oc=5) |
 | 2026-11-27 | — | Yahoo! Finance Canada | [PROG Holdings, Inc. (PRG) Stock Forecasts](https://news.google.com/rss/articles/CBMikwFBVV95cUxPRjBaSXZzSURqdjU0bjlwNXhKU3I3LWh5QVYtb29TaFlfRFdZR3MwOFJYMkZweDBvM2lBLURDSHhlX083QmlfNEtJY0RYU09FS0FvczNXZFo3bzRwWUpnMnp1dVlneF9VUWJ1U2hDVzVGYzRtbjZNSFFvY1VHVW1HcXRXV01NTnkwRHNyMWE4R3ZUM1k?oc=5) |
+| 2026-11-27 | — | Yahoo Finance | [PROG Holdings, Inc. (PRG) Stock Forecasts](https://news.google.com/rss/articles/CBMijwFBVV95cUxQN3FCOW1nQUl3dE5FVzMyX1ppdW1vME16b0lxZG1wYVQ4X2hKWUFqR0pvRFo3R082QTVaNVRhTVJwa2JxcWozY01xUEJpVU9JNDl5NEc2cW81S1ZaeGM3aWdoYk51dE9GNmVnR3prT2g0VWtXYmJKSE1KeG5JTEpyelZMY3RUUFdHZ2FrOTMtWQ?oc=5) |
 | 2026-11-27 | — | Yahoo Finance | [PROG Holdings (PRG) Up 24.3% Since Last Earnings Report: Can It Continue?](https://news.google.com/rss/articles/CBMikAFBVV95cUxNaEw2YXg4WngzLXZDbV9QaXl5aG9MMXlOU21TN2tZcWVzVk5OX09KeUJWaEVKVl9RTHRiQi1YV1BYdENzVzNaU2szYlhhaTFxYzNvWXVCdnZINXMwZ3Boa1BmV2lNWDVhQW1vaElGVGlpY29PaDJyRFR5cDNTSkZ6UVV6U1Q3UEFmVkZXM2p2YjQ?oc=5) |
+| 2026-11-27 | — | Nasdaq | [PROG Holdings (PRG) Up 24.3% Since Last Earnings Report: Can It Continue?](https://news.google.com/rss/articles/CBMilAFBVV95cUxQLWMweGFmUERqOERySF9DaGlGTUJZeFh1RDQ0X3BicjgtSXZJYTZzd1MtSDlLenNuSk5CT0FNYnRzYkFiRkFObEp4bVNPSTlDeFNLWFpIUDY1OGhxdHF0c3o0TDJ3bk5mT1RrejVCVGYwMXcyeXVXTTZSWjh4ZlVLVkdTN2RKYXVMbklMU0swT2pORk5F?oc=5) |
 | 2026-11-26 | — | Yahoo! Finance Canada | [PROG Holdings, Inc. (PRG) Stock Price, News, Quote & History](https://news.google.com/rss/articles/CBMiUEFVX3lxTE1PcFVPUmQ0N1NkYzJxbDdja3UtaGJMM0w3MHdlZ21NanFJNVRiT2NhZ2hmckpWenM2ZUR5US1yS1NXX0ZkaHZkdHNTR3Uwajd0?oc=5) |
-| 2026-11-26 | — | Yahoo Finance | [Learn Why The Bull Case For PROG Holdings (PRG) Could Change Following Credit Outlook Upgrade](https://news.google.com/rss/articles/CBMikwFBVV95cUxORVZEQktDRFNXTUtQdW9RM3VwUmVZTW5VWFAyc2ExOWZTSV9DYl9XQ0haVVdmT1Q3U0l0SlA0Qmxqek5IUkZDZGdPOTRpbDU0eFh2NVI3VmFaakZEOFgxRlpOdnZlNzhhSDBQenAxVDdBTlBKcnk0SndMeWtPRjdPQl90Ulh4VTBVNWtsRVlrSkEzWTQ?oc=5) |
-| 2026-11-25 | — | Yahoo Finance | [PROG Holdings, Inc. (PRG) Stock Forecasts](https://news.google.com/rss/articles/CBMijwFBVV95cUxQN3FCOW1nQUl3dE5FVzMyX1ppdW1vME16b0lxZG1wYVQ4X2hKWUFqR0pvRFo3R082QTVaNVRhTVJwa2JxcWozY01xUEJpVU9JNDl5NEc2cW81S1ZaeGM3aWdoYk51dE9GNmVnR3prT2g0VWtXYmJKSE1KeG5JTEpyelZMY3RUUFdHZ2FrOTMtWQ?oc=5) |
+| 2026-11-25 | — | Yahoo Finance | [Learn Why The Bull Case For PROG Holdings (PRG) Could Change Following Credit Outlook Upgrade](https://news.google.com/rss/articles/CBMikwFBVV95cUxORVZEQktDRFNXTUtQdW9RM3VwUmVZTW5VWFAyc2ExOWZTSV9DYl9XQ0haVVdmT1Q3U0l0SlA0Qmxqek5IUkZDZGdPOTRpbDU0eFh2NVI3VmFaakZEOFgxRlpOdnZlNzhhSDBQenAxVDdBTlBKcnk0SndMeWtPRjdPQl90Ulh4VTBVNWtsRVlrSkEzWTQ?oc=5) |
 | 2026-11-24 | — | Investing.com | [S&P revises PROG Holdings outlook to stable on rapid post-deal deleveraging](https://news.google.com/rss/articles/CBMiygFBVV95cUxQdGlCY05UMDBQTmtlcTRkLUZaZkRvRnh1NWFjUXZOZEY5QzlhWEhwSTNlbnFHS05yZXRUWTNubUFMMVFXZVlfc1lrS2lkNE5hWmZOelQxZ3lqTHY1eXlscWZFWWpiekt0VWN3WDUwRVdoQ3lRT0VJUkM4WFlNZ3l4Vk9Ib2k3VnRHUUNQbU5pcnl5Z2pGZEE1MGtWaG4wXzJYWURza2pZTkIzUkppLTZ3ekRkTzFXRzAwRkFzYlpyMWZJeDMwRXRSajFn?oc=5) |
 | 2026-11-18 | — | Yahoo Finance | [PROG Holdings, Inc. (PRG) Stock Forecasts](https://news.google.com/rss/articles/CBMijwFBVV95cUxOSDhuYjE2c3p6Vjl5aWdFbm9ic1hVck5sQ2I3Z0xtTnlGVUtCaXdTVzJscGsyUmUwUEdteHkzckkxMUlTVVhkeDVrYkdDM3dPZUFrdFBOOHNOcC1DM0hka3hDaU80aVRKNHZWZTFUdVFWUVdTbnFTOEt2VXBOSFNSR2R2NDlYVmotRUo1alhvaw?oc=5) |
 | 2026-11-18 | — | Stocktwits | [PRG: PROG Holdings Inc Latest Stock Price, Analysis, News and Trading Ideas](https://news.google.com/rss/articles/CBMiSEFVX3lxTFBJenZqeXFZTUh2Q3FLbTdVc1hkU1o0VVlRN3FnY3JhclRfbUYzd0tzVWUtN1FtSXlielkwalRjMTMzQ3RZN2UwSQ?oc=5) |

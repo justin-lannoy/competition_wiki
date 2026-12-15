@@ -2,19 +2,22 @@
 title: Katapult — Recent Coverage
 type: news
 competitor: [[katapult]]
-count: 213
-created: 2026-12-07
-updated: 2026-12-07
+count: 217
+created: 2026-12-15
+updated: 2026-12-15
 ---
 
 # Katapult — Recent Coverage
 
-_Updated: December 7, 2026_  ·  News & PR for [[katapult]]
+_Updated: December 15, 2026_  ·  News & PR for [[katapult]]
 
 ## Coverage
 
 | Date | Signal | Source | Headline |
 | --- | --- | --- | --- |
+| 2026-12-14 | — | www.marketscreener.com | [Katapult Holdings, Inc.(NasdaqGM: KPLT) added to Russell 3000 Value Benchmark](https://news.google.com/rss/articles/CBMiwgJBVV95cUxQTEwyeUdvcXJ1MGFNYkVnay1IYVc0Z1FURXNrbVRyTi1qdERZQy1wOTVEM3NuSUZ5V3d1UjVoTHVXcFd4TzJBRzN4NWtFQWRQd21fUDBMSzRnVkhsREstdEhrbS1kbWYycS1vOXp2TzJyNWZrR1BMYVF4X3JrU2FBWU5iTV82RXd1UDJmY3FZcXZsby03V2Fyanh6cVAzTzA3UGk0bGg1d25aMmhtRzBLczJqZFR2SUx3WEMwWHdfUFZDRmpVWWZRN29EeS0yai02ZkNSdnhLZ3VHbVlGMU9XWmFUcnJLWUdYUE9pMGdYbnVsOFhTUHAxOEhDYVNpamlZTW43QkNIZEFPclhrTHhFZ25ibEFaSERYVGcwaEJlbTVva3NEYVBTajhWaktCY1dUdFF1WnhEbTRmbzR6ak5SbkZB?oc=5) |
+| 2026-12-14 | — | www.marketscreener.com | [Katapult Holdings, Inc.(NasdaqGM:KPLT) dropped from Russell Microcap Growth Benchmark Index](https://news.google.com/rss/articles/CBMi2AFBVV95cUxQdDhjNDhrZ0F2MGRGdDI1czU0RDVyVmw5UlJ4VXA5LXM3STdmQ2xkSFpEa3M0ZTg0THh2Y0FxQnZMYmkxTGMzTktfMzZGZm85d2xLS0dXeEdXWGZvMjFqZHh6a0N4SndfaGNwdDFSWDJUYlhGQlU4QzRxSGM5Mjc3ck5fYXJaT2RGZkJzendCcFRrLUlZakczSTZZMmJZZmJJQXBBc1NkWjF3aHVVSGxJMG44Qkl0WDNGTmFrN1pUY2d5aVFwdGpITkVXcUlWeTEwNUZsdDN5SUc?oc=5) |
+| 2026-12-14 | — | www.marketscreener.com | [Katapult Holdings, Inc.(NasdaqGM: KPLT) added to Russell 2000 Index](https://news.google.com/rss/articles/CBMitwFBVV95cUxPSmh6b2RfNlJJSkljejBueTRqdmxLWDZkVVd5WTNDbm5GVzFBaTVqVUJ1YU15YU14YVNETTBIakhfbjBSdzNwbEQ0Vm5hSHQyVzdMOWtLR24zSDNEeXdTaXNVaFVoQUR2dU8ySzRvVnZVUjFCSjd6cERBSjhnWnVlSjhKMEYxN2R6SGttRXJ0ZnR4empGNGViaUlLaHQyR05vdzFuX0lSVVhnWUdwNS0xRUxvczVYMUE?oc=5) |
 | 2026-12-01 | — | Dealroom | [Katapult lands $110M revolver, refinancing prior debt](https://news.google.com/rss/articles/CBMijgFBVV95cUxQc0xYaU8tQWxMa21SdldYNEJpS1Y0VEpSc3FyMVlFdG16c2JnQkROMzJJa3FhYlJqeUNPaDdZZEU3bE14clkzd09fVGJSTnZJekljMFRHMTN2MlBheFhWQWhNV3ZibmV4OFJZUjlRQjRZZkhKS3A2WVlwYUdNbkJhOF9Bc3NwUVNEbkpkb1Bn?oc=5) |
 | 2026-11-30 | — | Marketing Derby | [Katapult founders named among most influential](https://news.google.com/rss/articles/CBMijgFBVV95cUxQcnN4c1NZcWR0RWE3bW9Ocmd4VEhWUEZCY0xaUjQ3TjNaUVpWRl91Y1lRMjUyY05mb0NWR2F4ZGtJZGVVWUVhb0p6VDZUXzVqNUxuMmFYZDdZbHg2YWJGWjB3YmJiRUFVbGFITGd1SDhwMU9JbmJGcW9SLUhaajhJeGh1WElHWWpONWJBaEZB?oc=5) |
 | 2026-11-30 | — | TradingView | [Katapult Secures $110 Million Revolving Facility, Expandable to $175 Million](https://news.google.com/rss/articles/CBMi0AFBVV95cUxPY3VsYWdoLURUejBPWmV1WHpYeEgwbW41N3BYODRxcVJhRXl1b1VsekEtT192RDg5WDhFMW56Qk5jNjY0SHJ6NERGWW9kNUtpT1dBd0psZGZmdUN0NjFEbWFPREZsVGdrQjBUZVQxY0JQcDJXTW56OGdyaFYwSWZ3YWJrNnZnZVJKZ2FzUnB6RjZfNVc2eTFLUWhtel9FT0lQWXZXbksyXzZfRWNNakRyWjJzMGN2aFJVc0prT2dOcTkwQTFfX3h3QTFQOUJXaHYx?oc=5) |
@@ -42,6 +45,7 @@ _Updated: December 7, 2026_  ·  News & PR for [[katapult]]
 | 2026-11-12 | — | Investing.com | [Katapult earnings beat by $0.23, revenue topped estimates](https://news.google.com/rss/articles/CBMipAFBVV95cUxPTS1melJOclM4VEFKd2tZTjdVVXdvLS1FM1BYQWNQVUxabExIcjl5YURRQk9ERFZINkJVN0VubU5MQTZGUThsU21maXJpNzZwRWE2MlFlV1g5b2hpUlpMbTU3bVQySm45d0dNX2hJQ25DVlJhVndJYWJfbXh4cWZfSUd1aFFUc2pSVWRuaHBqemROc0toUzVibDJQWW5nRHNoU0VXZw?oc=5) |
 | 2026-11-12 | — | GlobeNewswire | [Katapult Holdings Reports Third Quarter 2026 Results](https://news.google.com/rss/articles/CBMiwgFBVV95cUxPZ0tnSDdGWEt5R0ZKV1liLWM4RFhUYlp0MHhsOEtCQ1pRUVA0dHNjbmQ5bTBadjQ5SGZGVW1XcTZLTlRRVkx4R2VxN3l2aWV6NGR0ekhSYkJFdHdrejVaTHVteklMVllpX0hIRnFTQXl6S3N4MWd3aWw2TDl6R1lRZ2NMbktFZUxLY1daNnhSQVhrUkxxdWpBYVI0YzF6MWhyX3pYaGUzSnVFdm10TUZqckdZQ0tYSDhfY1dWcUx5N2VGZw?oc=5) |
 | 2026-11-12 | — | marketscreener.com | [Earnings Flash (KPLT) Katapult Posts Q3 Loss $0.38 a Share](https://news.google.com/rss/articles/CBMirAFBVV95cUxQM1hIdldTbEFaWjRCWnNZbjJyNDE5bU84NUtscXJySlREX0ppYjhZU1NLeWE0cWZDaUlydXNBQW52aldiTFVzYlY3dWR6b2FrZHhqemlNalh3SzEyOUQzVkFSQ0NJZS0yVDlYU051Q2hrRW9qcUZYNHRwLU9zeVZfYkJqVTFsTzZCeDFLRXR3YTdZZ011YW9DSTJxY25WMHNlUWNzN3M0NVR4N1I4?oc=5) |
+| 2026-11-12 | — | Benzinga | [Katapult Holdings Q3 2026 Earnings Call Transcript](https://news.google.com/rss/articles/CBMimwFBVV95cUxNMUpsTHJqbU1EOUNzVWs1TXVIb0txWTE0bTFOcGU0dGdNUndBWHEyOGg2TjdiR2dVenpJTzhNbUJkUVVmb2J3RWNvaWFic3dlSUpRR05TQThpVDZnSFdyQ25wSFNtT2ZCZ3VqTnNpRUFENWpqd0pwNFBLdnZSWmJzX0pyaWsxMnlYcHJIS3RiNFBNS2FxanZmMnpwVQ?oc=5) |
 | 2026-11-11 | — | Traders Union | [Live Katapult Holdings, Inc. (KPLT) Technical Analysis](https://news.google.com/rss/articles/CBMib0FVX3lxTE16SHF3RHplTHljNktiUlh0cmE5OVpUX01LMG9YYTZIOC1kWXZ2dGxLSDJIcG9ZaFNHOFVZdE1TaEpVTC0yNUkwdDIzbmZOcHlFb0EwSm1TeWJSS2E3TkF4T0VVOUdkaGFFYTdodlJMVQ?oc=5) |
 | 2026-11-11 | — | Global Banking & Finance Review | [Katapult Holdings falls 2.95% in Wednesday's session](https://news.google.com/rss/articles/CBMihwFBVV95cUxOTk5qWkhoOFFuN2EzdmgwdEFlQldiTzd3LWNUeWlUR0RYUF9fbnRjdGVHbUlKeXdkWEhjbmhWeXVQQXlxeGtSNzgxWDRYckVGblB4azNtSHdhNE1fekxVRndLTVNmWGdtYU5GRVRhX3ZwakpvU0VZeTIxaERnQ2lveTlyR3ZqUHc?oc=5) |
 | 2026-11-07 | — | Moomoo | [Earnings Preview: Katapult to Report Financial Results Pre-market on November 12](https://news.google.com/rss/articles/CBMisAFBVV95cUxNRk5hbW5jMUM5cTVaRUp5QktDM01IVl9jSEJHN1ZBX05VWE1YaUFuZnFOcWVEXzhOZlhUaGRyUjRZbG9QdXNXQ1JYME1wemtwZUNSVC1NelQwbUtNUEZhb2t6cTNoUXY3OHZCOTlfckdKYmZMTEozNGY0eG9FS3VBQ3R2Z0lMaFdpWmlDdjFGMVBPRTlLbklBN1BYXzBDajNEUERMdjhwZEZZNDR3bktjZw?oc=5) |

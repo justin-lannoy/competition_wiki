@@ -3,13 +3,13 @@ title: Scratchpay — Recent Coverage
 type: news
 competitor: [[scratchpay]]
 count: 5
-created: 2026-12-07
-updated: 2026-12-07
+created: 2026-12-15
+updated: 2026-12-15
 ---
 
 # Scratchpay — Recent Coverage
 
-_Updated: December 7, 2026_  ·  News & PR for [[scratchpay]]
+_Updated: December 15, 2026_  ·  News & PR for [[scratchpay]]
 
 ## Coverage
 

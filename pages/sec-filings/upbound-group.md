@@ -5,13 +5,13 @@ competitor: [[acima]]
 parent: Upbound Group
 ticker: UPBD
 count: 34
-created: 2026-12-07
-updated: 2026-12-07
+created: 2026-12-15
+updated: 2026-12-15
 ---
 
 # Upbound Group — SEC Filings
 
-_Updated: December 7, 2026_  ·  Filer for [[acima]] (UPBD)
+_Updated: December 15, 2026_  ·  Filer for [[acima]] (UPBD)
 
 ## Financial trends
 

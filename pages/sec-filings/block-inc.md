@@ -5,13 +5,13 @@ competitor: [[afterpay]]
 parent: Block, Inc.
 ticker: XYZ
 count: 34
-created: 2026-12-07
-updated: 2026-12-07
+created: 2026-12-15
+updated: 2026-12-15
 ---
 
 # Block, Inc. — SEC Filings
 
-_Updated: December 7, 2026_  ·  Filer for [[afterpay]] (XYZ)
+_Updated: December 15, 2026_  ·  Filer for [[afterpay]] (XYZ)
 
 ## Financial trends
 

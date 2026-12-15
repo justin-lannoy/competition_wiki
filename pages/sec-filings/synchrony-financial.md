@@ -4,14 +4,14 @@ type: sec-filing
 competitor: [[synchrony-financial]]
 parent: Synchrony Financial
 ticker: SYF
-count: 63
-created: 2026-12-07
-updated: 2026-12-07
+count: 65
+created: 2026-12-15
+updated: 2026-12-15
 ---
 
 # Synchrony Financial — SEC Filings
 
-_Updated: December 7, 2026_  ·  Filer for [[synchrony-financial]] (SYF)
+_Updated: December 15, 2026_  ·  Filer for [[synchrony-financial]] (SYF)
 
 ## Financial trends
 
@@ -37,6 +37,8 @@ _Quarterly, from SEC XBRL company facts._
 
 | Form | Filed | Period | Document | Local |
 | --- | --- | --- | --- | --- |
+| 8-K | 2026-12-08 | 2026-12-08 | [EDGAR](https://www.sec.gov/Archives/edgar/data/1601712/000160171226000049/syf-20261208.htm) | [file](../../sec-filings/synchrony-financial/2026-12-08_8-K_0001601712-26-000049.htm) |
+| 8-K | 2026-12-08 | 2026-12-08 | [EDGAR](https://www.sec.gov/Archives/edgar/data/1601712/000160171226000047/syf-20261208.htm) | [file](../../sec-filings/synchrony-financial/2026-12-08_8-K_0001601712-26-000047.htm) |
 | 8-K | 2026-11-10 | 2026-11-10 | [EDGAR](https://www.sec.gov/Archives/edgar/data/1601712/000160171226000045/syf-20261110.htm) | [file](../../sec-filings/synchrony-financial/2026-11-10_8-K_0001601712-26-000045.htm) |
 | 10-Q | 2026-10-22 | 2026-09-30 | [EDGAR](https://www.sec.gov/Archives/edgar/data/1601712/000160171226000043/syf-20260930.htm) | [file](../../sec-filings/synchrony-financial/2026-10-22_10-Q_0001601712-26-000043.htm) |
 | 8-K | 2026-10-20 | 2026-10-20 | [EDGAR](https://www.sec.gov/Archives/edgar/data/1601712/000160171226000041/syf-20261020.htm) | [file](../../sec-filings/synchrony-financial/2026-10-20_8-K_0001601712-26-000041.htm) |

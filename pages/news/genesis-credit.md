@@ -2,19 +2,21 @@
 title: Genesis Credit — Recent Coverage
 type: news
 competitor: [[genesis-credit]]
-count: 34
-created: 2026-12-07
-updated: 2026-12-07
+count: 36
+created: 2026-12-15
+updated: 2026-12-15
 ---
 
 # Genesis Credit — Recent Coverage
 
-_Updated: December 7, 2026_  ·  News & PR for [[genesis-credit]]
+_Updated: December 15, 2026_  ·  News & PR for [[genesis-credit]]
 
 ## Coverage
 
 | Date | Signal | Source | Headline |
 | --- | --- | --- | --- |
+| 2026-12-14 | — | Hotel Dive | [Why inclusive credit could be the key to unlocking hotel loyalty](https://news.google.com/rss/articles/CBMipwFBVV95cUxQWUpCZzVyMFBPckRWWkJYWHJsQ2RnQ0xxSEl3ZWQxRVlpal91YTNIa191QjFFbWZwejZHOHVkLXRYRUtZemFhYl9Sc3plM3pSTjQ1WGVlR2NOM2dwT1hRWWpVUXFlbzZMMnRZWExOWHRiNndnRld1SlF6ZXVpaXNXMWpZcjZVT2ZNeWxNNFEtVVRqbDBrcElETXFOcWFuOURTSDRfNnBjTQ?oc=5) |
+| 2026-12-09 | — | Legal 500 | [BIG MONEY: Members Of Concora Credit TCPA Class Action To Receive $1,056.00 Each!](https://news.google.com/rss/articles/CBMi8wFBVV95cUxOS2l2SHc4cF9GUGVVbmc2a0xuNW5XV04tYUhBVTNEWVh6bTVHQ0Q1ai1fZ0ZmZ2pyWG9lMHVyQUFnNFFqNTdyWFVnQ2ppVXJxSWw1dHpQSFNrdWhLMEhhUThodjExb1pZOUFMalVoc2JXYnZwV0hpbjJKa2VyaXV0aEozQlBycnBVc1NLZW5JbGt1WnkwbUQ5NWNMZ0hVU01PT3g0SElWY29iRXJrcWI0Mk1uWGZqOWZzMjh5Vk5wUkgwREh1Nk9ZY0ZnaG8yaHhiQW05SHlkMXBHQXFjbFExaFBmb0VWWnF6QW5kcEFORWtnR28?oc=5) |
 | 2026-12-07 | — | The National Law Review | [BIG MONEY: Members of Concora Credit TCPA Class Action to Receive $1,056.00 Each!](https://news.google.com/rss/articles/CBMipgFBVV95cUxOdnZCalg5R2VaeVFzNTdMU0c3LUNUQmdTMmpDRWlZVXNnbEhMNGZMbFIxOHdqRGFXYlQ1YU9DQk5Qd2hfbzBuYTd4czJMemhGTEVMNXlEM0YyV1BFZGRiS1JKUmxfejhJMzRFSHktc242N2xfdWp2TDEwdW9mUlZpck9hTnZHZ0E5X1hybE5Ea0dUTUpZOWJycTNadllTMkpIZFFyaWRR0gGrAUFVX3lxTE9JSkl3WWYtQlA0UzRRZUJucUNLSmZ5MDRUUWxaVXNMTWpha1NsNGpKY204THpKTEpRZC1OZ0dzRFpSNjA2LWVFb3gyd05sVE1abktLWEFoQzRhQTJ4WF9RN2NKSGZzQlh4bUFISWJUSVRiM0VDMzhWbFZmR1VGRDN4bjJwUElmRGZCaXUxZWptbXgzdHpXSTJKUGpScl9sQnZlTl9fTmIyczFZRQ?oc=5) |
 | 2026-12-07 | — | TCPAWorld | [BIG MONEY: Members of Concora Credit TCPA Class Action to Receive $1,056.00 Each!](https://news.google.com/rss/articles/CBMisAFBVV95cUxQWXh2bnlBRGg4dzljeEdxMEVqVGpyaVdra3cxYlcweFNmd1NSWnBPTzZqTVdWbVBBd0JVRVpRek5wd3BGdEF1amhqd0JBWHpkT3NjUFoxc3RycHFPUHdtUnpteGhxeDRaMDNVNjVhZHhGa0xtLVVraTBDRXdfaTJxYkg0UXN0VURxX25HNHZXX2ZnbWl6MlVvbHc5TTBYVG5QSmpiUDFlbmhhNDFEaUY5dtIBtgFBVV95cUxPQV9oV081Z1Vtb1FBWTZDTHpfQmJWU3hXdFpSdGowWm1wcFVocmNpbUcwQ1RMb1JKMDJNSGRCVldVQllaTl9ITkFXY0lZdXIxX19yUDBPVXpVdnpxQkt5TVB2TTREcEtUSV81ZjFvam0wZEkza1JMZmFDZlZPR0RFMkVSWVdMRzFpek1wTUhQT2NnR2lWOWRCV1BESi10bC1yR1R4LUktdTZlZ0RHLTV6R19yN3Jtdw?oc=5) |
 | 2026-12-03 | — | Marine News Magazine | [OMS Group's 6,500-Tonne-Capacity Cable Layer Hits Water in Vietnam](https://news.google.com/rss/articles/CBMihwFBVV95cUxOdHdVYno2cmNVSFZDZVJfWXlaelpjZlY1VmI5LXdybTJfZFV4d29NV3BQRXNMTTdZZkRCZGRLQkhfdWY4MDFIWGJMNEswMTY3N0M4OW1Ld2tRdkc3UWNfNWFuWHJRY09SUkJxczktUHJJdnFLWW94T2pUZWhLSUxYYkpxVzBGM2M?oc=5) |

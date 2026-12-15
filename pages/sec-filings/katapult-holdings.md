@@ -5,13 +5,13 @@ competitor: [[katapult]]
 parent: Katapult Holdings
 ticker: KPLT
 count: 56
-created: 2026-12-07
-updated: 2026-12-07
+created: 2026-12-15
+updated: 2026-12-15
 ---
 
 # Katapult Holdings — SEC Filings
 
-_Updated: December 7, 2026_  ·  Filer for [[katapult]] (KPLT)
+_Updated: December 15, 2026_  ·  Filer for [[katapult]] (KPLT)
 
 ## Financial trends
 

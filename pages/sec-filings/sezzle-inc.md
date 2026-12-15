@@ -5,13 +5,13 @@ competitor: [[sezzle]]
 parent: Sezzle Inc.
 ticker: SEZL
 count: 64
-created: 2026-12-07
-updated: 2026-12-07
+created: 2026-12-15
+updated: 2026-12-15
 ---
 
 # Sezzle Inc. — SEC Filings
 
-_Updated: December 7, 2026_  ·  Filer for [[sezzle]] (SEZL)
+_Updated: December 15, 2026_  ·  Filer for [[sezzle]] (SEZL)
 
 ## Financial trends
 

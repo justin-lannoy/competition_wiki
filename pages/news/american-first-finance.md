@@ -2,19 +2,25 @@
 title: American First Finance (AFF) — Recent Coverage
 type: news
 competitor: [[american-first-finance]]
-count: 218
-created: 2026-12-07
-updated: 2026-12-07
+count: 224
+created: 2026-12-15
+updated: 2026-12-15
 ---
 
 # American First Finance (AFF) — Recent Coverage
 
-_Updated: December 7, 2026_  ·  News & PR for [[american-first-finance]]
+_Updated: December 15, 2026_  ·  News & PR for [[american-first-finance]]
 
 ## Coverage
 
 | Date | Signal | Source | Headline |
 | --- | --- | --- | --- |
+| 2026-12-12 | — | Simply Wall St | [FirstCash Holdings (Nasdaq:FCFS) - Stock Analysis](https://news.google.com/rss/articles/CBMijgFBVV95cUxOandiWEl3WlF1VzFCZEtRalNHRDZqS3VTMnJOXzM5UUhVNzdYNGprSGRrVkNRd2FYV0EzMGdHQWYyYVZTNTlQLU02b2pDeXhOTjNDdHAwMDUyR2NXeVpHbzY1Z0NoSGFnNjFDLWlJeGRVVzl3bU9PYXI4OGlycE5ZMkwzdzVCR3FrY0t1RnBn?oc=5) |
+| 2026-12-08 | — | Investing.com | [FirstCash Holdings extends deadline for Ramsdens acquisition to May 2027](https://news.google.com/rss/articles/CBMixwFBVV95cUxOOU1aMUNQXzdaZVVKUE1TaEVJTENyU0dsakRFWEN3Mmttb2lXYUlCSWM5Z05NQXdIbTJDcXlPQ2lzSG5PQUpCWXpXbXdVcHVuWV9kOUtpbm5abl9GdDdnZE9kbTRjTzJzVUxJaEhqWXpsYy1kQzhhUjFZM0RuemdNWnBBSlNmQ1Y3Q2FZSERfMVFleDVfZ29ZYVFNTXJId0Qyby1HMmpjT25DSzg2Z3FHTDJJRjN4MmZYMjhxdnhSV1lrX0NncjZV?oc=5) |
+| 2026-12-08 | — | TradingView | [FirstCash Holdings Extends Ramsdens Acquisition Long-Stop Date to May 2027](https://news.google.com/rss/articles/CBMi0gFBVV95cUxNclRiNER3U21LejNjLUxrN2lKOEVVRWl5dENCWGduSWhWU1JpSzVQWmdneno4cUxxejY3TnVfcmNWM294X3hjTkNjVFEyWkE1aGNNV1JQbE12UmNOYUw5cUphSmJqV3k1VGlNVDlDMkFYc1VTOE1HcVQ4TmtvNEZGQzJKcHVER1hXbC1FQy1uU2wxSG5Ma1F2VWtOSkNmaFBaa3N3dDBIUUNETU95dE1fdEVJZkc1ckJrcGY1R2FKcVhNbmRJaTliZkYyRHhkakFYTFE?oc=5) |
+| 2026-12-08 | — | Investing.com Canada | [Form 8K Firstcash Holdings Inc For: 8 December By Investing.com](https://news.google.com/rss/articles/CBMiqgFBVV95cUxOMHdNejgtc2xNS0F4U2RBNXl4Vkt4MVVjNGswNlpwM1VsUTN6d08zRk5zZDVlMy00TUV0X2JjY2twWkRTVllMakI2QkZDdXlNdmZTeENoN3hmTXhDS3ROdk5KMWlHOVhCWWhsYm5Bd0tHdUVxemI2RkloUUVrVUR4MExlMEI0d0lTX3djSzNYN0tGRDJKQWV1UGQwSk9YbEJodm9VU2JHelZaZw?oc=5) |
+| 2026-12-08 | — | TradingView | [FirstCash Holdings Unit & Ramsdens Agree To Extend Long-Stop Date For Completion Of Acquisition](https://news.google.com/rss/articles/CBMi9AFBVV95cUxPTE5pMDFEb0hNZno0MVlwWXhsVTl2MkpXRkFMWmJzR2xBc0hpenc3QjRQR2s0WTNSS2JDNVRDU2RYeUxWTVZDZEVjSm12eEpWQzBnNXRmeGM2akFZSzFGOHRORmZvMGUwTVpoNmhQR04xMkdEWTJVYk90ekFTT1JvcExDLVZNOU1sYXh4QVpzREt1R00wc28ybDhCZFJPVkJXZldNYWEyWlZ1OXVMRGxkZWtyQmhtbFB6OUtYdXlBRGh2ZG81VTRBeFpmSFp3N3BzMFdCVUp0OGRwNHd4NE5NSUlsQXJzdlF2dUQyNFhYTHlUUjVi?oc=5) |
+| 2026-12-08 | — | TradingView | [REG - FirstCash Holdings Ramsdens Holdings - Extension of Long-Stop Date](https://news.google.com/rss/articles/CBMi3AFBVV95cUxNT0FTbFZTd2pWd1NuRWVLaGdod0RsamNaektIdG1aSHNZVUhFcUhoa1BPa04tdEdDUC1hdEhPbU1Da3JGYmNqcW9yWmVhVkxRQTF4S1lpRm5hb0RUdlljeHVsX1BnenB0NjFJWmdCdmNUUHljYkkyOHN5RGpZSkhaalpVRTF2R09QdXNkRGprSmZSenljWmRMdlc0OGpNcmRVajFwSHBQZjBQRFlqTnE4b3M0dlhVbXYxQnJNTlprX3JNMjF5TVVGR0lWWU1ZblNlaHFDcFQ3WWlqbXBs?oc=5) |
 | 2026-11-27 | — | Yahoo! Finance Canada | [FirstCash Holdings, Inc. (FCFS) Stock Price, News, Quote & History](https://news.google.com/rss/articles/CBMiUkFVX3lxTE8zTHV4WDlOZE1peGZzZzkxZlY3Vm9NLU9OSTZob2FHUmtnMXZ2cVBzVTl3ZHEyaGZxRnUzSDBfVVFGNlFPNTBuRVVhSWNuRUxsekE?oc=5) |
 | 2026-11-26 | — | Yahoo Finance Singapore | [FirstCash Holdings Inc (FF60.MU) Seasonal returns chart - Yahoo Finance](https://news.google.com/rss/articles/CBMiZkFVX3lxTE5tTHlhb3hxaUZJOGFyaHBDaHU1VFoyNWRUZy0yTGRhWkFOYTJHODNqc3kwSXd5R2ltN2Utc3M0Qno5blZYRnFOYnN5UGNXUHlndC1mQUh0MXlzb1huNHdYRzZ4RFhCUQ?oc=5) |
 | 2026-11-26 | — | Yahoo! Finance Canada | [FirstCash Holdings, Inc. (FCFS) Stock Forecasts](https://news.google.com/rss/articles/CBMikwFBVV95cUxQWkk4Q2hVU0RnX1dkWi11bnBUQ0FUZ09vOVk4U0FDdlRWSEZOQWhkTWc4MmJVUFRzUGRjY2NFVnlCMGd2N2xIMVJsbDl6SXZRNmQ4ZktOeFRMYmYtNHdEWFNKS0hHejBES0twUVpyQmljYkZMa0NsUHgzRW9sb3VBV0VUTXVWREZ3TUw2YmI5NzhjaDQ?oc=5) |

@@ -5,13 +5,13 @@ competitor: [[progressive-leasing]]
 parent: PROG Holdings
 ticker: PRG
 count: 36
-created: 2026-12-07
-updated: 2026-12-07
+created: 2026-12-15
+updated: 2026-12-15
 ---
 
 # PROG Holdings — SEC Filings
 
-_Updated: December 7, 2026_  ·  Filer for [[progressive-leasing]] (PRG)
+_Updated: December 15, 2026_  ·  Filer for [[progressive-leasing]] (PRG)
 
 ## Financial trends
 

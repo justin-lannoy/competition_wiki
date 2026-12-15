@@ -2,19 +2,23 @@
 title: Kafene — Recent Coverage
 type: news
 competitor: [[kafene]]
-count: 24
-created: 2026-12-07
-updated: 2026-12-07
+count: 28
+created: 2026-12-15
+updated: 2026-12-15
 ---
 
 # Kafene — Recent Coverage
 
-_Updated: December 7, 2026_  ·  News & PR for [[kafene]]
+_Updated: December 15, 2026_  ·  News & PR for [[kafene]]
 
 ## Coverage
 
 | Date | Signal | Source | Headline |
 | --- | --- | --- | --- |
+| 2026-12-11 | — | Bota Sot | [The Inspectorate closes a cafe in Shtime for poor hygienic conditions](https://news.google.com/rss/articles/CBMiowNBVV95cUxPTGpFX084QnhnR3BEbFgyNE5OaGhCTEhQYmZiU2ZEeFRSQkJPSFZIbVRKWDZoY0NfeG5WdXEtdkpyUk90cFEtcGVRLTBsYnlsaU5fQ1BQZFlaZExQTHFQQldfOFMzajRjQjgxX0gtdFlnWHFNeVBIWmQxankwTjNqWEZPbzRGajNKeEg1MExGRUpEWnFXMXIzczFxcS0tVkN2U3V6MmFCOTVRLVRUcVduQVdvb1Zmdm01bUhORmw1UlF5aVd3WTdLTVYzVElCU1BObGJZbjc2aXVXWDlsTDZObzZiNU5lZ2xOUDl5NWtpQVVmUmFtWWg5OU1LbWRYSFg1QXNPU3lpOERyd3ljVzA1OVU1UmtNcjdhOXdJSDNQY2h4a0h6blg1cF9tRU0xUWJvM3dzazV0NEJCaGJSb3U4dkp2X3kzS0V6N1NKWVB3MUM1dEZiSnVRZ0tPTkxsLUZvbC02NnppMVNQY05pZjYxVmFXRWkxVjlVZEdoLUdsSGdUYVJRS1d5aXhPdXlXZEVDcS1BUmN3MjdoMk1qZVVRZ3gwdw?oc=5) |
+| 2026-12-10 | — | Bota Sot | [Ish-drejtori i Agim Veliut takohet në kafene me Shpejtim Bulliqin](https://news.google.com/rss/articles/CBMitwFBVV95cUxNbHpjMlhXY2JEMUpzNUxGQUxvazhhUDZaUmZjdVh5ems4U2JrdUFfdXV0WnRKVFQzN3FCa0Z6Z0EyUlVLSklWWjE4b1h3NHlpTUVyZGJwMWFwSEVOZTBIazQ1Q2FhbXphOXBiQmRLLVdjM29jMHNMQTZOc0pkVnBFMnhYbC1mTnMwUlhXSUN6U2tSeTR1ODE4alNQNnBPUXpHUnBIRU5CYVBHOEVUV1Y1WlU4U3ZYdk0?oc=5) |
+| 2026-12-10 | — | Bota Sot | [Tre persona akuzohen për zjarrvënie të qëllimshme në një kafene në Shkup](https://news.google.com/rss/articles/CBMiuwFBVV95cUxQU180U3h3aFl4b09QTzNfVU51cTNQMTZpeDJ6X05XZmN6S1M5ZW5OUEVyRHZVXzlZWVRBR21MUlFVMFpySWxZQUFtVS1ORlJncDBNcUxOZTZrVkxyOVhhMk9UWlVaOXhyRTRiQlNhNHhtLU94bmxYeG55MHZORW5iRDBmRGFRYjNJVXZUV0J6ZFhZTl9CRy1URW1KLUNnYmo1aEpTTHQxWWswa2ItSGFEcEpDNEhkcGEtMUlB?oc=5) |
+| 2026-12-10 | — | Bota Sot | [Massive brawl in a cafe in Posusje, BiH](https://news.google.com/rss/articles/CBMinwFBVV95cUxNQUdLYzRxMmdxYzctMEplWlF6MWhNZWpyNWlxQmxEaGh5emY3UHZvTzJGc25DYzlEdldQR1daQ0ZyTUFPb1c0LUNOSVJSellhQ1lKalVCMFRaM0NZQUJBQVhBSl9BVk9weDJkNzNiTUtZUUZ4M1NSemZlVEFsbDVMWUpsRUk5MnM4djhZOFR3YmE1U1RIVjg2bG5fMTVydHc?oc=5) |
 | 2026-12-03 | — | KOHA.net | [Mother in Peja beat and abandoned her 4-year-old and 3-month-old children, arrested in cafe](https://news.google.com/rss/articles/CBMirAFBVV95cUxQZkJrUXdla3lfMU1CLU91SFo4czk5MzFKZ1Q4SzVUOUIySmp1UEwzejM5Y0JTWFVKLXpIVVhfM2ZSWF8xLV9kRkRqWUVHT1F4TXdGRjVTWVM0X015YTZEZ3RSc2pLQkYwSFhtc2tWby1IYkdFY0ZLTFF4YjY3TmhRdmlSSUdTZUYyMU1OUURCUG5xY3JtVDM0X2Q2WW9Ib1pURk9CVURZX1BJUHBw?oc=5) |
 | 2026-12-03 | — | Bota Sot | [The Inspectorate closes a cafe in Shtime for poor hygienic conditions](https://news.google.com/rss/articles/CBMitgFBVV95cUxNVUxzeFYzaGpfNWtfX0phVy1lNmpMVC1LVUJkbzNZbUlVMHZmUzNmQUl2ejc4Q3FaNnR5NFdFNFVfai0xSThQTDdlX1llZFFHVXhvaHBMTUhablI0Y0FlSVpxZVBvZXZjQmJ0ZFdrNF9oRUhxWEU2S2NuR0dRemdtR3J4NlZGWlZILXNXNWpvTlVCZGNFLXVGQXNLWEVnQU5YYk5nREh3N1Z6THhGOVhzX1gtSGlwQQ?oc=5) |
 | 2026-11-09 | — | KOHA JONË | [Kikia clashes with Hoxha: SHISH has turned into a cafeteria for ordinary people](https://news.google.com/rss/articles/CBMipwFBVV95cUxPS0JiNENxbmRZejRMdk5xTDBGMmlLOHQwSnE4UlVTZXpSWFh6c1FsaXZEbmZ4ODJ4bUlKZHFpTUZDTzAweFY1VEdEeDZuYjVJVmtsa0JwdFFsaFo3ZVBiMzNPSEhiT0VvWE5WeWFKZzZUN3JXZ3lEU1QzTGM1QS1OUFlFX3JNZzNsVXBWU0x5YjNnZ1dqMUhGRTVXc2N2TzhMQTQyclB2aw?oc=5) |

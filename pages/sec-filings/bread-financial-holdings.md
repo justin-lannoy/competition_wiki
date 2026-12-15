@@ -4,14 +4,14 @@ type: sec-filing
 competitor: [[bread-financial]]
 parent: Bread Financial Holdings
 ticker: BFH
-count: 82
-created: 2026-12-07
-updated: 2026-12-07
+count: 83
+created: 2026-12-15
+updated: 2026-12-15
 ---
 
 # Bread Financial Holdings — SEC Filings
 
-_Updated: December 7, 2026_  ·  Filer for [[bread-financial]] (BFH)
+_Updated: December 15, 2026_  ·  Filer for [[bread-financial]] (BFH)
 
 ## Financial trends
 
@@ -37,6 +37,7 @@ _Quarterly, from SEC XBRL company facts._
 
 | Form | Filed | Period | Document | Local |
 | --- | --- | --- | --- | --- |
+| 8-K | 2026-12-09 | 2026-12-09 | [EDGAR](https://www.sec.gov/Archives/edgar/data/1101215/000110121526000104/bfh-20261209.htm) | [file](../../sec-filings/bread-financial-holdings/2026-12-09_8-K_0001101215-26-000104.htm) |
 | 8-K | 2026-11-10 | 2026-11-10 | [EDGAR](https://www.sec.gov/Archives/edgar/data/1101215/000110121526000102/bfh-20261110.htm) | [file](../../sec-filings/bread-financial-holdings/2026-11-10_8-K_0001101215-26-000102.htm) |
 | 8-K | 2026-11-03 | 2026-11-02 | [EDGAR](https://www.sec.gov/Archives/edgar/data/1101215/000119312526444703/d163000d8k.htm) | [file](../../sec-filings/bread-financial-holdings/2026-11-03_8-K_0001193125-26-444703.htm) |
 | 8-K | 2026-10-28 | 2026-10-27 | [EDGAR](https://www.sec.gov/Archives/edgar/data/1101215/000110121526000099/bfh-20261027.htm) | [file](../../sec-filings/bread-financial-holdings/2026-10-28_8-K_0001101215-26-000099.htm) |

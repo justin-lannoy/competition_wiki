@@ -4,14 +4,14 @@ type: sec-filing
 competitor: [[american-first-finance]]
 parent: FirstCash Holdings
 ticker: FCFS
-count: 52
-created: 2026-12-07
-updated: 2026-12-07
+count: 53
+created: 2026-12-15
+updated: 2026-12-15
 ---
 
 # FirstCash Holdings — SEC Filings
 
-_Updated: December 7, 2026_  ·  Filer for [[american-first-finance]] (FCFS)
+_Updated: December 15, 2026_  ·  Filer for [[american-first-finance]] (FCFS)
 
 ## Financial trends
 
@@ -41,6 +41,7 @@ _Quarterly, from SEC XBRL company facts._
 
 | Form | Filed | Period | Document | Local |
 | --- | --- | --- | --- | --- |
+| 8-K | 2026-12-08 | 2026-12-08 | [EDGAR](https://www.sec.gov/Archives/edgar/data/840489/000084048926000108/fcfs-20261208.htm) | [file](../../sec-filings/firstcash-holdings/2026-12-08_8-K_0000840489-26-000108.htm) |
 | 8-K | 2026-11-16 | 2026-11-16 | [EDGAR](https://www.sec.gov/Archives/edgar/data/840489/000084048926000105/fcfs-20261116.htm) | [file](../../sec-filings/firstcash-holdings/2026-11-16_8-K_0000840489-26-000105.htm) |
 | 8-K | 2026-11-02 | 2026-11-02 | [EDGAR](https://www.sec.gov/Archives/edgar/data/840489/000084048926000103/fcfs-20261102.htm) | [file](../../sec-filings/firstcash-holdings/2026-11-02_8-K_0000840489-26-000103.htm) |
 | 8-K | 2026-10-28 | 2026-10-27 | [EDGAR](https://www.sec.gov/Archives/edgar/data/840489/000084048926000101/fcfs-20261027.htm) | [file](../../sec-filings/firstcash-holdings/2026-10-28_8-K_0000840489-26-000101.htm) |

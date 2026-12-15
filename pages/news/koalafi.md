@@ -2,19 +2,21 @@
 title: Koalafi — Recent Coverage
 type: news
 competitor: [[koalafi]]
-count: 10
-created: 2026-12-07
-updated: 2026-12-07
+count: 12
+created: 2026-12-15
+updated: 2026-12-15
 ---
 
 # Koalafi — Recent Coverage
 
-_Updated: December 7, 2026_  ·  News & PR for [[koalafi]]
+_Updated: December 15, 2026_  ·  News & PR for [[koalafi]]
 
 ## Coverage
 
 | Date | Signal | Source | Headline |
 | --- | --- | --- | --- |
+| 2026-10-27 | — | yespress.io | [Acima - Inside Lease-to-Own Shopping](https://news.google.com/rss/articles/CBMiPkFVX3lxTE1VNnV4dWNKeEFjS2xzR2RCUGpaaFJOLTRzanFqWUVoa3k0TDhkQlJZbkVGdjJuMDJHUVJkcWVn?oc=5) |
+| 2026-10-27 | — | yespress.io | [Kiwi - Credit Gets Another Look](https://news.google.com/rss/articles/CBMiPEFVX3lxTE9kQm0xMURmRmN5c1ZwV21qV2NlaWQ2cXlwSDdkcUUwVm1iMmpkX3pUX3pMbmZPVzJmT2pTbw?oc=5) |
 | 2026-10-26 | — | yespress.io | [Rob Finnegan - Co-founder & Former CEO, Koalafi](https://news.google.com/rss/articles/CBMiR0FVX3lxTE5DNnFEZ1JROUU3N0JSMGc0WmFWWld3Yk9hOE9oUVktVndBZTZILWlLSDhkRTJIVmJrUW5nWE05S3ByRHdxdlRn?oc=5) |
 | 2026-10-25 | — | yespress.io | [Koalafi - Lease-to-own at checkout](https://news.google.com/rss/articles/CBMiQEFVX3lxTE1mOUtkRU92QUQ4elF1bXV3WkNxR3gzS0Jwc2FmVmRhQWk2ZElhWmdtX0xieGFUdG10S1B1UDNrY3g?oc=5) |
 | 2026-09-10 | — | PR Newswire | [Koalafi's enhanced app makes it easier for customers to manage their leases and shop with merchants in one place](https://news.google.com/rss/articles/CBMi-wFBVV95cUxPVTE4el9LZmZKb1NYRklCOWw1WVJXRlBVQUFCOUxmcVYtSGdFdDJNZ2xFczhZai1vdjMwYW1LazZESlZ5N1pzc3NJUDhuelpaVXVDQ3JkODFlYTBxamlrM2dmMnIwZzhlblhEN08wNGhEN1BtYUM2c25TTkI3UUp3M21qWFZBUEthLW5hdDNJZWtTUjF6bGMyNHNUalBId1VwUmRBN1FnazhDLWN1ZjNOZWdJZjFwc0kyYVBDS1dCU3ZQdVlXTmdxeURnVkdfeGZoajBRRzZtUXdXNjBzT1ZhSUZ0RW1YZmhQc3ZpQlE5VEx5UEZ3UG1KOVQ1Zw?oc=5) |
